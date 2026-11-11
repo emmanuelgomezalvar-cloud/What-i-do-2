@@ -1,0 +1,1407 @@
+{
+  "meta": {
+    "descripcion": "Modelo interno de puntuación Holland (RIASEC) para el test vocacional.",
+    "categorias": {
+      "R": "Realista",
+      "I": "Investigador",
+      "A": "Artístico",
+      "S": "Social",
+      "E": "Emprendedor",
+      "C": "Convencional"
+    },
+    "escalaRespuestasRadio": {
+      "Totalmente de acuerdo": 2,
+      "acuerdo": 1,
+      "neutro": 0,
+      "desacuerdo": -1,
+      "Totalmente en desacuerdo": -2
+    },
+    "valorOpcionCheckboxMarcada": 2,
+    "formulaPuntuacion": "Para cada pregunta tipo radio con respuesta registrada en answers[n]: puntos_categoria += escalaRespuestasRadio[respuesta] * questions[n][categoria] (donde el peso es 1 para la categoría asignada y 0 para el resto). Para cada pregunta checkbox: por cada opción i marcada en answers[`${n}_${i}`] === true, puntos_categoria += valorOpcionCheckboxMarcada * checkboxOptions[n][i][categoria]. Sumar en un acumulador por categoría (R,I,A,S,E,C) a lo largo de las 72 preguntas del test.",
+    "interpretacion": "Cada categoria RIASEC tiene exactamente 17 items (10 preguntas radio + 7 opciones de checkbox), y cada item marcado/acordado al maximo vale lo mismo (2 puntos), sin importar si es radio o checkbox. Esto hace que los 6 puntajes sean comparables entre si de forma justa (antes, categorias con mas items podian inflarse artificialmente frente a categorias con menos). Cada carrera en 'careers' tiene un codigoHolland de 3 letras ordenadas por relevancia (ej. 'SAE'). Para sugerir carreras se usa el indice C de Holland (variante de Brown & Gore 1994, confirmada en la literatura academica como el metodo recomendado, rango 0-18): 1) calcular el codigo del usuario (1 a 3 letras, solo categorias con puntaje positivo, ordenadas de mayor a menor). 2) para cada carrera, comparar el codigo del usuario contra el codigo de la carrera posicion por posicion, usando la distancia en el hexagono RIASEC (orden circular R-I-A-S-E-C: mismo=3 puntos, adyacente=2, alterno=1, opuesto=0), ponderado por la posicion (peso 3 para la 1ra letra, 2 para la 2da, 1 para la 3ra -- esta ponderacion 3:2:1 tambien esta validada en la literatura para codigos de longitud desigual, Eggerth & Andrew). 3) sumar los puntajes de todas las posiciones disponibles en el codigo del usuario. 4) ordenar todas las carreras de mayor a menor puntaje y mostrar el top N (recomendado: 9, repartido en 3 niveles de compatibilidad). Ademas del indice C, el resultado incluye 2 indicadores adicionales de la teoria de Holland: consistencia (que tan cercanas en el hexagono son las 2 categorias dominantes del usuario) y diferenciacion (que tan marcado o parejo es el perfil completo, medido como la amplitud entre el puntaje mas alto y el mas bajo de las 6 categorias).",
+    "notaPrivacidad": "Esta clasificación y sus pesos son lógica interna de cálculo; la interfaz de usuario solo debe mostrar el resultado final (áreas dominantes y carreras sugeridas).",
+    "formulaCongruencia": "Version 2 (riasec.py): compatibilidad (0-100) = 0.75 * indiceC_0a100 + 0.25 * ajustePerfil. indiceC = suma para i=0..min(len(codigoUsuario),3)-1 de peso[i] * similitudHexagono(codigoUsuario[i], codigoCarrera[i]), peso=[3,2,1], similitudHexagono = 3 - distanciaEnHexagono. Si hay areas empatadas (a <= 2 puntos), se calcula el indiceC para cada orden posible y se usa (promedio + mejor) / 2. ajustePerfil = (3*p100[codigo[0]] + 2*p100[codigo[1]] + 1*p100[codigo[2]]) / 6, donde p100 es el puntaje del usuario en escala 0-100 (rango real -20 a 34). Niveles: >= 80 muy compatibles, >= 65 compatibles, resto tambien podrian interesarte. Maximo 3 carreras con el mismo codigo exacto entre las 9 mostradas.",
+    "carrerasAMostrar": 9,
+    "hexagonoRIASEC": "R-I-A-S-E-C (orden circular; opuestas: R-S, I-E, A-C)",
+    "diferenciacion": "Indice de Iachan sobre puntajes 0-100: mas alto - (2.o + 4.o) / 2. >= 25 muy diferenciado, >= 12 diferenciado.",
+    "versionAlgoritmo": 2
+  },
+  "questions": {
+    "1": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "2": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "3": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "4": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "5": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "6": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "7": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "8": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "9": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "10": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "11": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "12": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "13": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "14": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "15": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "16": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "17": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "18": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "19": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "20": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "21": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "22": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "23": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "24": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "25": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "26": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "27": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "28": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "29": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "30": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "31": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "32": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "33": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "34": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "35": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "36": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "37": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "38": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "39": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "40": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "41": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "42": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "43": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "44": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "47": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "48": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "49": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "50": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 1,
+      "C": 0
+    },
+    "51": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "52": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "53": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "54": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 1
+    },
+    "65": {
+      "R": 0,
+      "I": 0,
+      "A": 1,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "66": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "67": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "68": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "69": {
+      "R": 1,
+      "I": 0,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "70": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    },
+    "71": {
+      "R": 0,
+      "I": 0,
+      "A": 0,
+      "S": 1,
+      "E": 0,
+      "C": 0
+    },
+    "72": {
+      "R": 0,
+      "I": 1,
+      "A": 0,
+      "S": 0,
+      "E": 0,
+      "C": 0
+    }
+  },
+  "checkboxOptions": {
+    "45": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "46": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "55": [
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "56": [
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "57": [
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "58": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "59": [
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "60": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "61": [
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "62": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "63": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 1,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 1,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ],
+    "64": [
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 1,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 1,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 1
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 1,
+        "C": 0
+      },
+      {
+        "R": 0,
+        "I": 0,
+        "A": 0,
+        "S": 0,
+        "E": 0,
+        "C": 0
+      }
+    ]
+  },
+  "careers": [
+    {
+      "name": "Ingeniería mecánica",
+      "code": "RIC"
+    },
+    {
+      "name": "Ingeniería industrial",
+      "code": "RCE"
+    },
+    {
+      "name": "Ingeniería civil",
+      "code": "RIC"
+    },
+    {
+      "name": "Ingeniería agronómica",
+      "code": "RIS"
+    },
+    {
+      "name": "Medicina veterinaria",
+      "code": "RIS"
+    },
+    {
+      "name": "Técnico en electromecánica",
+      "code": "RCI"
+    },
+    {
+      "name": "Educación física / Kinesiología",
+      "code": "RSE"
+    },
+    {
+      "name": "Arquitectura (obra y construcción)",
+      "code": "RIA"
+    },
+    {
+      "name": "Piloto aviador",
+      "code": "RIC"
+    },
+    {
+      "name": "Mecánica automotriz",
+      "code": "RCI"
+    },
+    {
+      "name": "Ingeniería en minas",
+      "code": "RIC"
+    },
+    {
+      "name": "Paramédico / emergencias",
+      "code": "RSI"
+    },
+    {
+      "name": "Ingeniería forestal",
+      "code": "RIS"
+    },
+    {
+      "name": "Zootecnia",
+      "code": "RIS"
+    },
+    {
+      "name": "Ingeniería agrícola",
+      "code": "RIC"
+    },
+    {
+      "name": "Topografía",
+      "code": "RIC"
+    },
+    {
+      "name": "Medicina",
+      "code": "ISA"
+    },
+    {
+      "name": "Biología",
+      "code": "IRA"
+    },
+    {
+      "name": "Física",
+      "code": "IRA"
+    },
+    {
+      "name": "Química",
+      "code": "IRC"
+    },
+    {
+      "name": "Matemática",
+      "code": "ICR"
+    },
+    {
+      "name": "Ingeniería en sistemas / informática",
+      "code": "IRC"
+    },
+    {
+      "name": "Ciencias ambientales",
+      "code": "IRS"
+    },
+    {
+      "name": "Astronomía",
+      "code": "IRA"
+    },
+    {
+      "name": "Estadística",
+      "code": "ICR"
+    },
+    {
+      "name": "Farmacia",
+      "code": "IRC"
+    },
+    {
+      "name": "Odontología",
+      "code": "ISR"
+    },
+    {
+      "name": "Ciencia de datos",
+      "code": "ICR"
+    },
+    {
+      "name": "Ingeniería biomédica",
+      "code": "IRC"
+    },
+    {
+      "name": "Geología",
+      "code": "IRA"
+    },
+    {
+      "name": "Diseño gráfico",
+      "code": "AER"
+    },
+    {
+      "name": "Diseño de indumentaria",
+      "code": "AER"
+    },
+    {
+      "name": "Bellas artes",
+      "code": "AIR"
+    },
+    {
+      "name": "Música",
+      "code": "AIS"
+    },
+    {
+      "name": "Cine y realización audiovisual",
+      "code": "AES"
+    },
+    {
+      "name": "Letras / Escritura creativa",
+      "code": "AIS"
+    },
+    {
+      "name": "Arquitectura (diseño)",
+      "code": "AIR"
+    },
+    {
+      "name": "Publicidad creativa",
+      "code": "AES"
+    },
+    {
+      "name": "Fotografía",
+      "code": "ARE"
+    },
+    {
+      "name": "Teatro / Danza",
+      "code": "ASE"
+    },
+    {
+      "name": "Diseño de interiores",
+      "code": "AER"
+    },
+    {
+      "name": "Animación digital",
+      "code": "ARI"
+    },
+    {
+      "name": "Diseño industrial / de producto",
+      "code": "ARI"
+    },
+    {
+      "name": "Ilustración",
+      "code": "ARI"
+    },
+    {
+      "name": "Gastronomía de autor / chef",
+      "code": "ARE"
+    },
+    {
+      "name": "Traducción literaria",
+      "code": "AIS"
+    },
+    {
+      "name": "Psicología",
+      "code": "SIA"
+    },
+    {
+      "name": "Trabajo social",
+      "code": "SEA"
+    },
+    {
+      "name": "Educación / Docencia",
+      "code": "SAE"
+    },
+    {
+      "name": "Enfermería",
+      "code": "SIR"
+    },
+    {
+      "name": "Terapia ocupacional",
+      "code": "SIA"
+    },
+    {
+      "name": "Fonoaudiología",
+      "code": "SIA"
+    },
+    {
+      "name": "Recursos humanos (orientación a personas)",
+      "code": "SEC"
+    },
+    {
+      "name": "Sociología",
+      "code": "SIA"
+    },
+    {
+      "name": "Nutrición",
+      "code": "SIR"
+    },
+    {
+      "name": "Fisioterapia",
+      "code": "SRI"
+    },
+    {
+      "name": "Educación diferencial / especial",
+      "code": "SAE"
+    },
+    {
+      "name": "Antropología",
+      "code": "SIA"
+    },
+    {
+      "name": "Administración de empresas",
+      "code": "ECS"
+    },
+    {
+      "name": "Marketing",
+      "code": "EAS"
+    },
+    {
+      "name": "Derecho",
+      "code": "ESC"
+    },
+    {
+      "name": "Ciencias políticas",
+      "code": "ESA"
+    },
+    {
+      "name": "Comercio internacional",
+      "code": "ECS"
+    },
+    {
+      "name": "Gestión hotelera y turismo",
+      "code": "ESA"
+    },
+    {
+      "name": "Relaciones públicas",
+      "code": "ESA"
+    },
+    {
+      "name": "Gerencia comercial / ventas",
+      "code": "ECS"
+    },
+    {
+      "name": "Emprendimiento / negocios propios",
+      "code": "EAC"
+    },
+    {
+      "name": "Economía",
+      "code": "ECI"
+    },
+    {
+      "name": "Gestión de marca / branding",
+      "code": "EAS"
+    },
+    {
+      "name": "Finanzas / banca de inversión",
+      "code": "ECI"
+    },
+    {
+      "name": "Gestión de proyectos",
+      "code": "ECR"
+    },
+    {
+      "name": "Periodismo / comunicación",
+      "code": "EAS"
+    },
+    {
+      "name": "Contador público",
+      "code": "CEI"
+    },
+    {
+      "name": "Administración (área administrativa)",
+      "code": "CES"
+    },
+    {
+      "name": "Bibliotecología / Archivística",
+      "code": "CIS"
+    },
+    {
+      "name": "Auditoría",
+      "code": "CEI"
+    },
+    {
+      "name": "Comercio exterior",
+      "code": "CES"
+    },
+    {
+      "name": "Logística",
+      "code": "CRE"
+    },
+    {
+      "name": "Sistemas de información administrativa",
+      "code": "CIE"
+    },
+    {
+      "name": "Secretariado ejecutivo",
+      "code": "CSE"
+    },
+    {
+      "name": "Gestión de RRHH (administrativa)",
+      "code": "CSE"
+    },
+    {
+      "name": "Análisis financiero",
+      "code": "CEI"
+    },
+    {
+      "name": "Gestión documental",
+      "code": "CSI"
+    },
+    {
+      "name": "Control de calidad",
+      "code": "CRI"
+    },
+    {
+      "name": "Comercio y ventas (administración)",
+      "code": "CES"
+    },
+    {
+      "name": "Ingeniería eléctrica",
+      "code": "RIC"
+    },
+    {
+      "name": "Ingeniería en telecomunicaciones",
+      "code": "RIC"
+    },
+    {
+      "name": "Electricista",
+      "code": "RCI"
+    },
+    {
+      "name": "Ingeniería petrolera",
+      "code": "RIC"
+    },
+    {
+      "name": "Ingeniería en energías renovables",
+      "code": "RIC"
+    },
+    {
+      "name": "Microbiología",
+      "code": "IRC"
+    },
+    {
+      "name": "Ingeniería química",
+      "code": "IRC"
+    },
+    {
+      "name": "Ciberseguridad",
+      "code": "ICR"
+    },
+    {
+      "name": "Inteligencia artificial / Machine learning",
+      "code": "ICR"
+    },
+    {
+      "name": "Diseño de moda / Estilismo",
+      "code": "AER"
+    },
+    {
+      "name": "Diseño de videojuegos",
+      "code": "ARI"
+    },
+    {
+      "name": "Composición musical",
+      "code": "AIS"
+    },
+    {
+      "name": "Escenografía y vestuario",
+      "code": "ARE"
+    },
+    {
+      "name": "Guionismo (cine y TV)",
+      "code": "AIS"
+    },
+    {
+      "name": "Trabajo comunitario / ONG",
+      "code": "SEA"
+    },
+    {
+      "name": "Pedagogía infantil / preescolar",
+      "code": "SAE"
+    },
+    {
+      "name": "Asistencia espiritual / capellanía",
+      "code": "SAI"
+    },
+    {
+      "name": "Gestión de eventos",
+      "code": "EAS"
+    },
+    {
+      "name": "Comercio electrónico / E-commerce",
+      "code": "ECA"
+    },
+    {
+      "name": "Banca y microfinanzas",
+      "code": "ECS"
+    },
+    {
+      "name": "Gestión deportiva",
+      "code": "ESR"
+    },
+    {
+      "name": "Corretaje de seguros",
+      "code": "ECS"
+    },
+    {
+      "name": "Catastro y registro de propiedad",
+      "code": "CRI"
+    },
+    {
+      "name": "Traducción técnica y certificación de documentos",
+      "code": "CIS"
+    }
+  ]
+}

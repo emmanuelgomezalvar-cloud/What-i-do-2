@@ -1,0 +1,4487 @@
+{
+  "meta": {
+    "generado": "2026-11-02",
+    "nota": "Oferta en Medellín y su área metropolitana recopilada y verificada de los sitios oficiales y fuentes públicas institucionales de cada universidad (noviembre 2026). Puede cambiar: confirma siempre en la página de la universidad.",
+    "alcance": "Medellín y área metropolitana"
+  },
+  "universidades": [
+    {
+      "id": "udea",
+      "nombre": "Universidad de Antioquia",
+      "sigla": "UdeA",
+      "tipo": "Pública",
+      "web": "https://www.udea.edu.co",
+      "cobertura": "completa",
+      "nota": "Solo Sede Medellín; se excluyen los programas de las sedes regionales.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Antropología",
+          "programas": [
+            "Antropología"
+          ]
+        },
+        {
+          "carrera": "Astronomía",
+          "programas": [
+            "Astronomía"
+          ]
+        },
+        {
+          "carrera": "Bellas artes",
+          "programas": [
+            "Artes Plásticas"
+          ]
+        },
+        {
+          "carrera": "Bibliotecología / Archivística",
+          "programas": [
+            "Archivística",
+            "Bibliotecología"
+          ]
+        },
+        {
+          "carrera": "Biología",
+          "programas": [
+            "Biología"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política"
+          ]
+        },
+        {
+          "carrera": "Cine y realización audiovisual",
+          "programas": [
+            "Comunicación Audiovisual y Multimedial"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Música",
+            "Licenciatura en Danza",
+            "Licenciatura en Artes Escénicas",
+            "Licenciatura en Artes Plásticas",
+            "Licenciatura en Ciencias Naturales",
+            "Licenciatura en Ciencias Sociales",
+            "Licenciatura en Educación Básica Primaria",
+            "Licenciatura en Educación Especial",
+            "Licenciatura en Educación Infantil",
+            "Licenciatura en Filosofía",
+            "Licenciatura en Física",
+            "Licenciatura en Lenguas Extranjeras con Énfasis en Inglés y Francés",
+            "Licenciatura en Literatura y Lengua Castellana",
+            "Licenciatura en Matemáticas",
+            "Pedagogía",
+            "Licenciatura en Educación Física"
+          ]
+        },
+        {
+          "carrera": "Educación diferencial / especial",
+          "programas": [
+            "Licenciatura en Educación Especial"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Licenciatura en Educación Física",
+            "Entrenamiento Deportivo"
+          ]
+        },
+        {
+          "carrera": "Enfermería",
+          "programas": [
+            "Enfermería"
+          ]
+        },
+        {
+          "carrera": "Estadística",
+          "programas": [
+            "Estadística"
+          ]
+        },
+        {
+          "carrera": "Farmacia",
+          "programas": [
+            "Química Farmacéutica"
+          ]
+        },
+        {
+          "carrera": "Física",
+          "programas": [
+            "Física"
+          ]
+        },
+        {
+          "carrera": "Gestión documental",
+          "programas": [
+            "Archivística"
+          ]
+        },
+        {
+          "carrera": "Ingeniería biomédica",
+          "programas": [
+            "Bioingeniería"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería eléctrica",
+          "programas": [
+            "Ingeniería eléctrica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Ingeniería de Telecomunicaciones"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ingeniería mecánica",
+          "programas": [
+            "Ingeniería mecánica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería química",
+          "programas": [
+            "Ingeniería química"
+          ]
+        },
+        {
+          "carrera": "Letras / Escritura creativa",
+          "programas": [
+            "Filología Hispánica"
+          ]
+        },
+        {
+          "carrera": "Matemática",
+          "programas": [
+            "Matemáticas"
+          ]
+        },
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina"
+          ]
+        },
+        {
+          "carrera": "Medicina veterinaria",
+          "programas": [
+            "Medicina veterinaria"
+          ]
+        },
+        {
+          "carrera": "Microbiología",
+          "programas": [
+            "Microbiología Industrial y Ambiental",
+            "Microbiología y Bioanálisis"
+          ]
+        },
+        {
+          "carrera": "Música",
+          "programas": [
+            "Música",
+            "Música - Canto"
+          ]
+        },
+        {
+          "carrera": "Nutrición",
+          "programas": [
+            "Nutrición y Dietética"
+          ]
+        },
+        {
+          "carrera": "Odontología",
+          "programas": [
+            "Odontología"
+          ]
+        },
+        {
+          "carrera": "Paramédico / emergencias",
+          "programas": [
+            "Tecnología en Atención Pre Hospitalaria"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicaciones",
+            "Periodismo"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Química",
+          "programas": [
+            "Química"
+          ]
+        },
+        {
+          "carrera": "Sociología",
+          "programas": [
+            "Sociología"
+          ]
+        },
+        {
+          "carrera": "Teatro / Danza",
+          "programas": [
+            "Arte Dramático",
+            "Licenciatura en Danza",
+            "Licenciatura en Artes Escénicas"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Trabajo social"
+          ]
+        },
+        {
+          "carrera": "Traducción literaria",
+          "programas": [
+            "Traducción Inglés-Francés-Español"
+          ]
+        },
+        {
+          "carrera": "Traducción técnica y certificación de documentos",
+          "programas": [
+            "Traducción Inglés-Francés-Español"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 62
+    },
+    {
+      "id": "unal",
+      "nombre": "Universidad Nacional de Colombia, sede Medellín",
+      "sigla": "UNAL",
+      "tipo": "Pública",
+      "web": "https://medellin.unal.edu.co",
+      "cobertura": "completa",
+      "nota": "Programas confirmados de las facultades de Minas, Ciencias, Ciencias Agrarias, Ciencias Humanas y Económicas, y Arquitectura.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Ingeniería Administrativa"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Arquitectura",
+            "Construcción"
+          ]
+        },
+        {
+          "carrera": "Bellas artes",
+          "programas": [
+            "Artes Plásticas"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Estadística",
+          "programas": [
+            "Estadística"
+          ]
+        },
+        {
+          "carrera": "Geología",
+          "programas": [
+            "Ingeniería Geológica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería agronómica",
+          "programas": [
+            "Ingeniería agronómica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería agrícola",
+          "programas": [
+            "Ingeniería agrícola"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería eléctrica",
+          "programas": [
+            "Ingeniería eléctrica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en minas",
+          "programas": [
+            "Ingeniería de Minas y Metalurgia"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ciencias de la Computación",
+            "Ingeniería de Sistemas e Informática"
+          ]
+        },
+        {
+          "carrera": "Ingeniería forestal",
+          "programas": [
+            "Ingeniería forestal"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ingeniería mecánica",
+          "programas": [
+            "Ingeniería mecánica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería petrolera",
+          "programas": [
+            "Ingeniería de Petróleos"
+          ]
+        },
+        {
+          "carrera": "Ingeniería química",
+          "programas": [
+            "Ingeniería química"
+          ]
+        },
+        {
+          "carrera": "Matemática",
+          "programas": [
+            "Matemáticas"
+          ]
+        },
+        {
+          "carrera": "Química",
+          "programas": [
+            "Química"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 23
+    },
+    {
+      "id": "pjic",
+      "nombre": "Politécnico Colombiano Jaime Isaza Cadavid",
+      "sigla": "Politécnico JIC",
+      "tipo": "Pública",
+      "web": "https://www.politecnicojic.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración Industrial",
+            "Administración Pública"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Tecnología en Costos y Auditoría"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Ingeniería en Ciencia de Datos"
+          ]
+        },
+        {
+          "carrera": "Cine y realización audiovisual",
+          "programas": [
+            "Tecnología en Producción Audiovisual",
+            "Diseño Audiovisual",
+            "Comunicación Audiovisual"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Control de calidad",
+          "programas": [
+            "Ingeniería de Productividad y Calidad"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Ciencias Sociales",
+            "Licenciatura en Ciencias Naturales",
+            "Licenciatura en Educación Física, Recreación y Deportes"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Licenciatura en Educación Física, Recreación y Deportes",
+            "Profesional en Deporte"
+          ]
+        },
+        {
+          "carrera": "Gestión de eventos",
+          "programas": [
+            "Tecnología en Producción de Eventos"
+          ]
+        },
+        {
+          "carrera": "Gestión hotelera y turismo",
+          "programas": [
+            "Tecnología en Gestión Turística"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería Informática"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Tecnología en Gestión Logística Integral"
+          ]
+        },
+        {
+          "carrera": "Medicina veterinaria",
+          "programas": [
+            "Medicina Veterinaria y Zootecnia"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Medicina Veterinaria y Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 19
+    },
+    {
+      "id": "iudigital",
+      "nombre": "IU Digital de Antioquia (virtual)",
+      "sigla": "IU Digital",
+      "tipo": "Pública",
+      "web": "https://www.iudigital.edu.co",
+      "cobertura": "completa",
+      "nota": "Oferta virtual institucional completa con sede en Medellín.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Tecnología en Gestión Administrativa",
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Catastro y registro de propiedad",
+          "programas": [
+            "Tecnología en Gestión Catastral y Agrimensura"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Profesional en Ciencias Ambientales"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Tecnología en Gestión Comercial Agroempresarial"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Básica Primaria"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Tecnología en Gestión Comercial Agroempresarial"
+          ]
+        },
+        {
+          "carrera": "Gestión hotelera y turismo",
+          "programas": [
+            "Administración de Empresas Turísticas y Hoteleras"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Software y Datos",
+            "Tecnología en Desarrollo de Software"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Tecnología en Gestión Logística Portuaria y del Transporte"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación y Periodismo Digital"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Publicidad y Mercadeo Digital"
+          ]
+        },
+        {
+          "carrera": "Topografía",
+          "programas": [
+            "Tecnología en Gestión Catastral y Agrimensura"
+          ]
+        },
+        {
+          "carrera": "Trabajo comunitario / ONG",
+          "programas": [
+            "Tecnología en Desarrollo Comunitario",
+            "Ingeniería en Desarrollo Territorial"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Profesional en Trabajo Social"
+          ]
+        }
+      ],
+      "totalProgramas": 17
+    },
+    {
+      "id": "pascual",
+      "nombre": "Institución Universitaria Pascual Bravo",
+      "sigla": "Pascual Bravo",
+      "tipo": "Pública",
+      "web": "https://pascualbravo.edu.co/pregrados/",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Ingeniería Administrativa"
+          ]
+        },
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Tecnología en Animación Digital"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Profesional en Diseño de Vestuario",
+            "Tecnología en Diseño y Producción de Vestuario"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Profesional en Diseño de Vestuario",
+            "Tecnología en Diseño y Producción de Vestuario"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Profesional en Diseño Gráfico",
+            "Tecnología en Diseño y Producción Gráfica"
+          ]
+        },
+        {
+          "carrera": "Electricista",
+          "programas": [
+            "Tecnología Eléctrica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería eléctrica",
+          "programas": [
+            "Ingeniería eléctrica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Software"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ingeniería mecánica",
+          "programas": [
+            "Ingeniería mecánica"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Ingeniería en Logística",
+            "Tecnología en Gestión Logística"
+          ]
+        },
+        {
+          "carrera": "Mecánica automotriz",
+          "programas": [
+            "Tecnología en Mecánica Automotriz"
+          ]
+        },
+        {
+          "carrera": "Técnico en electromecánica",
+          "programas": [
+            "Tecnología en Sistemas Electromecánicos"
+          ]
+        }
+      ],
+      "totalProgramas": 15
+    },
+    {
+      "id": "itm",
+      "nombre": "Instituto Tecnológico Metropolitano",
+      "sigla": "ITM",
+      "tipo": "Pública",
+      "web": "https://www.itm.edu.co",
+      "cobertura": "completa",
+      "nota": "Oferta oficial confirmada de pregrados profesionales y tecnológicos.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración Tecnológica"
+          ]
+        },
+        {
+          "carrera": "Gestión deportiva",
+          "programas": [
+            "Administración del Deporte"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Ingeniería Financiera",
+            "Tecnología en Análisis de Costos y Presupuestos"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Tecnología en Análisis de Costos y Presupuestos"
+          ]
+        },
+        {
+          "carrera": "Bellas artes",
+          "programas": [
+            "Artes Visuales"
+          ]
+        },
+        {
+          "carrera": "Cine y realización audiovisual",
+          "programas": [
+            "Cine",
+            "Artes de la Grabación y Producción Musical"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ciencias Ambientales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Control de calidad",
+          "programas": [
+            "Ingeniería de la Calidad",
+            "Tecnología en Control de Calidad"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Ingeniería Financiera"
+          ]
+        },
+        {
+          "carrera": "Ingeniería biomédica",
+          "programas": [
+            "Ingeniería biomédica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas",
+            "Tecnología en Desarrollo de Software"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Ingeniería de Telecomunicaciones"
+          ]
+        },
+        {
+          "carrera": "Música",
+          "programas": [
+            "Artes de la Grabación y Producción Musical"
+          ]
+        },
+        {
+          "carrera": "Técnico en electromecánica",
+          "programas": [
+            "Tecnología en Sistemas Electromecánicos"
+          ]
+        }
+      ],
+      "totalProgramas": 16
+    },
+    {
+      "id": "tdea",
+      "nombre": "Tecnológico de Antioquia",
+      "sigla": "TdeA",
+      "tipo": "Pública",
+      "web": "https://tdea.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Ciberseguridad",
+          "programas": [
+            "Tecnología en Gestión de la Ciberseguridad"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales",
+            "Tecnología en Gestión de Comercio Exterior y Logística",
+            "Técnica Profesional en Procesos de Comercio Exterior y Logística"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales",
+            "Tecnología en Gestión de Comercio Exterior y Logística",
+            "Técnica Profesional en Procesos de Comercio Exterior y Logística"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Profesional en Administración Comercial",
+            "Tecnología en Gestión Comercial"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Campesina y Rural",
+            "Licenciatura en Educación Física, Recreación y Deportes",
+            "Licenciatura en Educación Infantil",
+            "Licenciatura en Literatura y Lengua Castellana"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Licenciatura en Educación Física, Recreación y Deportes"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Profesional en Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Profesional en Administración Comercial",
+            "Tecnología en Gestión Comercial"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Profesional en Administración Comercial"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        }
+      ],
+      "totalProgramas": 12
+    },
+    {
+      "id": "colmayor",
+      "nombre": "Institución Universitaria Colegio Mayor de Antioquia",
+      "sigla": "Colegio Mayor",
+      "tipo": "Pública",
+      "web": "https://www.colmayor.edu.co/programas/",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Arquitectura",
+            "Construcciones Civiles"
+          ]
+        },
+        {
+          "carrera": "Catastro y registro de propiedad",
+          "programas": [
+            "Tecnología en Gestión Catastral"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Tecnología en Gestión Comercial",
+            "Ingeniería Comercial"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Ciencias Sociales"
+          ]
+        },
+        {
+          "carrera": "Gastronomía de autor / chef",
+          "programas": [
+            "Tecnología en Gestión de Servicios Gastronómicos",
+            "Gastronomía y Culinaria"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Tecnología en Gestión Comercial",
+            "Ingeniería Comercial"
+          ]
+        },
+        {
+          "carrera": "Gestión hotelera y turismo",
+          "programas": [
+            "Tecnología en Gestión Turística",
+            "Administración de Empresas Turísticas"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Tecnología en Gestión de la Comunicación en Medios",
+            "Comunicación Social"
+          ]
+        },
+        {
+          "carrera": "Trabajo comunitario / ONG",
+          "programas": [
+            "Tecnología en Gestión Comunitaria"
+          ]
+        }
+      ],
+      "totalProgramas": 13
+    },
+    {
+      "id": "upb",
+      "nombre": "Universidad Pontificia Bolivariana, sede Medellín",
+      "sigla": "UPB",
+      "tipo": "Privada",
+      "web": "https://www.upb.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas",
+            "Ingeniería Administrativa"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Ingeniería en Diseño de Entretenimiento Digital",
+            "Tecnología en Animación Digital"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Asistencia espiritual / capellanía",
+          "programas": [
+            "Teología"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Ingeniería en Ciencia de Datos"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Diseño de Vestuario"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Diseño de Vestuario"
+          ]
+        },
+        {
+          "carrera": "Diseño de videojuegos",
+          "programas": [
+            "Ingeniería en Diseño de Entretenimiento Digital"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño gráfico"
+          ]
+        },
+        {
+          "carrera": "Diseño industrial / de producto",
+          "programas": [
+            "Diseño Industrial"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Etnoeducación",
+            "Licenciatura en Español - Inglés",
+            "Licenciatura en Filosofía y Letras"
+          ]
+        },
+        {
+          "carrera": "Emprendimiento / negocios propios",
+          "programas": [
+            "Gestión del Emprendimiento y la Innovación"
+          ]
+        },
+        {
+          "carrera": "Enfermería",
+          "programas": [
+            "Enfermería"
+          ]
+        },
+        {
+          "carrera": "Ingeniería eléctrica",
+          "programas": [
+            "Ingeniería eléctrica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas e Informática"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ingeniería mecánica",
+          "programas": [
+            "Ingeniería mecánica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería química",
+          "programas": [
+            "Ingeniería química"
+          ]
+        },
+        {
+          "carrera": "Letras / Escritura creativa",
+          "programas": [
+            "Estudios Literarios"
+          ]
+        },
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Social - Periodismo"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Publicidad y Marketing Digital"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Trabajo social"
+          ]
+        }
+      ],
+      "totalProgramas": 31
+    },
+    {
+      "id": "eafit",
+      "nombre": "Universidad EAFIT",
+      "sigla": "EAFIT",
+      "tipo": "Privada",
+      "web": "https://www.eafit.edu.co/pregrados",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Negocios"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de Negocios"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Finanzas"
+          ]
+        },
+        {
+          "carrera": "Biología",
+          "programas": [
+            "Biología"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño industrial / de producto",
+          "programas": [
+            "Ingeniería de Diseño de Producto"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Finanzas"
+          ]
+        },
+        {
+          "carrera": "Geología",
+          "programas": [
+            "Ingeniería Geológica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería agronómica",
+          "programas": [
+            "Ingeniería Agronómica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ingeniería mecánica",
+          "programas": [
+            "Ingeniería mecánica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería química",
+          "programas": [
+            "Ingeniería química"
+          ]
+        },
+        {
+          "carrera": "Letras / Escritura creativa",
+          "programas": [
+            "Literatura"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Música",
+          "programas": [
+            "Música"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Social"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        }
+      ],
+      "totalProgramas": 21
+    },
+    {
+      "id": "udem",
+      "nombre": "Universidad de Medellín",
+      "sigla": "UdeM",
+      "tipo": "Privada",
+      "web": "https://programas.udemedellin.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Ingeniería Financiera"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Ingeniería de Datos e Inteligencia Artificial"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política"
+          ]
+        },
+        {
+          "carrera": "Cine y realización audiovisual",
+          "programas": [
+            "Comunicación y Lenguajes Audiovisuales"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Diseño y Gestión de la Moda y el Textil"
+          ]
+        },
+        {
+          "carrera": "Diseño de interiores",
+          "programas": [
+            "Diseño y Gestión de Espacios"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Diseño y Gestión de la Moda y el Textil"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Ingeniería Financiera"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Computación Científica",
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Ingeniería de Telecomunicaciones"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Inteligencia artificial / Machine learning",
+          "programas": [
+            "Ingeniería de Datos e Inteligencia Artificial"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Comunicación Gráfica Publicitaria"
+          ]
+        },
+        {
+          "carrera": "Relaciones públicas",
+          "programas": [
+            "Comunicación y Relaciones Corporativas"
+          ]
+        }
+      ],
+      "totalProgramas": 21
+    },
+    {
+      "id": "amigo",
+      "nombre": "Universidad Católica Luis Amigó",
+      "sigla": "Luis Amigó",
+      "tipo": "Privada",
+      "web": "https://www.ucatolicaluisamigo.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Asistencia espiritual / capellanía",
+          "programas": [
+            "Teología"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño gráfico"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Infantil",
+            "Licenciatura en Lenguas Extranjeras con Énfasis en Inglés"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Actividad Física y Deporte"
+          ]
+        },
+        {
+          "carrera": "Gastronomía de autor / chef",
+          "programas": [
+            "Gastronomía Profesional"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Social"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Publicidad"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Trabajo social"
+          ]
+        }
+      ],
+      "totalProgramas": 17
+    },
+    {
+      "id": "usb",
+      "nombre": "Universidad de San Buenaventura, Medellín",
+      "sigla": "USB",
+      "tipo": "Privada",
+      "web": "https://usbmed.edu.co/programas/pregrados",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Negocios"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de Negocios"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño industrial / de producto",
+          "programas": [
+            "Diseño Industrial"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Física y Deporte",
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Licenciatura en Educación Física y Deporte",
+            "Tecnología en Entrenamiento Deportivo"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Datos y Software"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        }
+      ],
+      "totalProgramas": 13
+    },
+    {
+      "id": "ces",
+      "nombre": "Universidad CES",
+      "sigla": "CES",
+      "tipo": "Privada",
+      "web": "https://www.ces.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Biología",
+          "programas": [
+            "Biología"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ecología"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Enfermería",
+          "programas": [
+            "Enfermería"
+          ]
+        },
+        {
+          "carrera": "Farmacia",
+          "programas": [
+            "Química Farmacéutica"
+          ]
+        },
+        {
+          "carrera": "Fisioterapia",
+          "programas": [
+            "Fisioterapia"
+          ]
+        },
+        {
+          "carrera": "Ingeniería biomédica",
+          "programas": [
+            "Ingeniería biomédica"
+          ]
+        },
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina"
+          ]
+        },
+        {
+          "carrera": "Medicina veterinaria",
+          "programas": [
+            "Medicina Veterinaria y Zootecnia"
+          ]
+        },
+        {
+          "carrera": "Nutrición",
+          "programas": [
+            "Nutrición y Dietética"
+          ]
+        },
+        {
+          "carrera": "Odontología",
+          "programas": [
+            "Odontología"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Medicina Veterinaria y Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 14
+    },
+    {
+      "id": "ucc",
+      "nombre": "Universidad Cooperativa de Colombia, Medellín-Envigado",
+      "sigla": "UCC",
+      "tipo": "Privada",
+      "web": "https://ucc.edu.co/campus-medellin-envigado",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Matemáticas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Software"
+          ]
+        },
+        {
+          "carrera": "Ingeniería mecánica",
+          "programas": [
+            "Ingeniería mecánica"
+          ]
+        },
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina"
+          ]
+        },
+        {
+          "carrera": "Odontología",
+          "programas": [
+            "Odontología"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        }
+      ],
+      "totalProgramas": 11
+    },
+    {
+      "id": "fumc",
+      "nombre": "Fundación Universitaria María Cano",
+      "sigla": "María Cano",
+      "tipo": "Privada",
+      "web": "https://www.fumc.edu.co/medellin/",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Fisioterapia",
+          "programas": [
+            "Fisioterapia"
+          ]
+        },
+        {
+          "carrera": "Fonoaudiología",
+          "programas": [
+            "Fonoaudiología"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Software"
+          ]
+        },
+        {
+          "carrera": "Nutrición",
+          "programas": [
+            "Nutrición y Dietética"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Terapia ocupacional",
+          "programas": [
+            "Terapia ocupacional"
+          ]
+        }
+      ],
+      "totalProgramas": 9
+    },
+    {
+      "id": "esumer",
+      "nombre": "ESUMER",
+      "sigla": "ESUMER",
+      "tipo": "Privada",
+      "web": "https://esumer.edu.co/ofertacademica/",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Tecnología en Gestión Administrativa y Financiera",
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Tecnología en Comercio Internacional",
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Tecnología en Comercio Internacional",
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Administración Comercial y de Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Administración Comercial y de Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Tecnología en Gestión Logística",
+            "Administración Logística"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Tecnología en Gestión de Mercadeo",
+            "Administración Comercial y de Mercadeo"
+          ]
+        }
+      ],
+      "totalProgramas": 10
+    },
+    {
+      "id": "unaula",
+      "nombre": "Universidad Autónoma Latinoamericana",
+      "sigla": "UNAULA",
+      "tipo": "Privada",
+      "web": "https://www.unaula.edu.co",
+      "cobertura": "completa",
+      "nota": "Verificada oferta presencial completa.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Ciencias Sociales",
+            "Licenciatura en Ciencias Naturales y Educación Ambiental"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería Informática"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ingeniería Ambiental"
+          ]
+        },
+        {
+          "carrera": "Sociología",
+          "programas": [
+            "Sociología"
+          ]
+        }
+      ],
+      "totalProgramas": 11
+    },
+    {
+      "id": "remington",
+      "nombre": "Corporación Universitaria Remington",
+      "sigla": "Uniremington",
+      "tipo": "Privada",
+      "web": "https://www.uniremington.edu.co",
+      "cobertura": "completa",
+      "nota": "Oferta presencial y virtual confirmada Sede Medellín.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas",
+            "Administración de Empresas Turísticas y Hoteleras"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño Gráfico"
+          ]
+        },
+        {
+          "carrera": "Enfermería",
+          "programas": [
+            "Enfermería"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina"
+          ]
+        },
+        {
+          "carrera": "Medicina veterinaria",
+          "programas": [
+            "Medicina veterinaria"
+          ]
+        },
+        {
+          "carrera": "Nutrición",
+          "programas": [
+            "Nutrición y Dietética"
+          ]
+        }
+      ],
+      "totalProgramas": 12
+    },
+    {
+      "id": "eia",
+      "nombre": "Universidad EIA",
+      "sigla": "EIA",
+      "tipo": "Privada",
+      "web": "https://www.eia.edu.co/pregrados/",
+      "cobertura": "completa",
+      "nota": "Oferta académica completa de pregrados profesionales.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Ingeniería Administrativa"
+          ]
+        },
+        {
+          "carrera": "Biología",
+          "programas": [
+            "Biología Teórica y Computacional"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía Urbana y Regional"
+          ]
+        },
+        {
+          "carrera": "Ingeniería biomédica",
+          "programas": [
+            "Ingeniería biomédica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas y Computación"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ingeniería Ambiental"
+          ]
+        },
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina (en convenio con el Hospital Pablo Tobón Uribe)"
+          ]
+        }
+      ],
+      "totalProgramas": 9
+    },
+    {
+      "id": "usta-medellin",
+      "nombre": "Universidad Santo Tomás - Sede Medellín",
+      "sigla": "USTA",
+      "tipo": "Privada",
+      "web": "https://www.ustamed.edu.co",
+      "cobertura": "completa",
+      "nota": "Oferta verificada de la Sede Medellín.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Arquitectura"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Arquitectura",
+            "Construcción en Arquitectura e Ingeniería"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Administración Ambiental y de los Recursos Naturales"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Construcción en Arquitectura e Ingeniería",
+            "Ingeniería Civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería en Informática"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Ingeniería de Telecomunicaciones"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Ingeniería en Logística y Operaciones"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 13
+    },
+    {
+      "id": "iush",
+      "nombre": "Institución Universitaria Salazar y Herrera",
+      "sigla": "IUSH",
+      "tipo": "Privada",
+      "web": "https://www.iush.edu.co",
+      "cobertura": "completa",
+      "nota": "Catálogo de pregrados presenciales e institucionales completo.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas",
+            "Tecnología en Gestión Empresarial"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Tecnología en Gestión Financiera"
+          ]
+        },
+        {
+          "carrera": "Bellas artes",
+          "programas": [
+            "Artes Visuales"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Ingeniería en Inteligencia de Negocios"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Tecnología en Mercadeo y Ventas",
+            "Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Composición musical",
+          "programas": [
+            "Realización y Producción Musical"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Diseño de Modas",
+            "Tecnología en Producción de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño Gráfico",
+            "Tecnología en Diseño Gráfico"
+          ]
+        },
+        {
+          "carrera": "Gestión de RRHH (administrativa)",
+          "programas": [
+            "Tecnología en Gestión del Talento Humano",
+            "Administración Humana"
+          ]
+        },
+        {
+          "carrera": "Ingeniería eléctrica",
+          "programas": [
+            "Ingeniería Electrónica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas",
+            "Tecnología en Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Ingeniería Electrónica"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo",
+            "Tecnología en Mercadeo y Ventas"
+          ]
+        },
+        {
+          "carrera": "Música",
+          "programas": [
+            "Realización y Producción Musical"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Organizacional"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Creación Publicitaria",
+            "Tecnología en Gestión Publicitaria"
+          ]
+        },
+        {
+          "carrera": "Recursos humanos (orientación a personas)",
+          "programas": [
+            "Tecnología en Gestión del Talento Humano",
+            "Administración Humana"
+          ]
+        },
+        {
+          "carrera": "Relaciones públicas",
+          "programas": [
+            "Comunicación Organizacional"
+          ]
+        },
+        {
+          "carrera": "Técnico en electromecánica",
+          "programas": [
+            "Tecnología en Electromecánica"
+          ]
+        }
+      ],
+      "totalProgramas": 24
+    },
+    {
+      "id": "escolme",
+      "nombre": "Institución Universitaria ESCOLME",
+      "sigla": "ESCOLME",
+      "tipo": "Privada",
+      "web": "https://www.escolme.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas",
+            "Tecnología en Gestión de Empresas de Salud",
+            "Tecnología en Administración"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Administración Financiera",
+            "Tecnología en Gestión Financiera",
+            "Tecnología en Gestión de Finanzas"
+          ]
+        },
+        {
+          "carrera": "Ciberseguridad",
+          "programas": [
+            "Tecnología en Redes y Seguridad Informática"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales",
+            "Tecnología en Comercio Exterior",
+            "Tecnología en Gestión de Comercio Exterior"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales",
+            "Tecnología en Comercio Exterior"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Tecnología en Administración de Ventas"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Tecnología en Administración de Ventas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Tecnología en Informática",
+            "Ingeniería de Software"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo",
+            "Tecnología en Mercadotecnia",
+            "Tecnología en Gestión de Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Sistemas de información administrativa",
+          "programas": [
+            "Administración de Sistemas Informáticos"
+          ]
+        }
+      ],
+      "totalProgramas": 20
+    },
+    {
+      "id": "bellas-artes",
+      "nombre": "Fundación Universitaria Bellas Artes",
+      "sigla": "FUBA",
+      "tipo": "Privada",
+      "web": "https://www.bellasartes.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Diseño Interactivo"
+          ]
+        },
+        {
+          "carrera": "Bellas artes",
+          "programas": [
+            "Artes Plásticas"
+          ]
+        },
+        {
+          "carrera": "Diseño de videojuegos",
+          "programas": [
+            "Diseño Interactivo"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño Visual"
+          ]
+        },
+        {
+          "carrera": "Fotografía",
+          "programas": [
+            "Fotografía"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Comunicación Publicitaria"
+          ]
+        },
+        {
+          "carrera": "Música",
+          "programas": [
+            "Música",
+            "Profesionalización en Música"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Comunicación Publicitaria"
+          ]
+        }
+      ],
+      "totalProgramas": 7
+    },
+    {
+      "id": "uniminuto-antioquia",
+      "nombre": "Corporación Universitaria Minuto de Dios - Rectoría Antioquia",
+      "sigla": "UNIMINUTO",
+      "tipo": "Privada",
+      "web": "https://www.uniminuto.edu",
+      "cobertura": "completa",
+      "nota": "Oferta presencial y a distancia verificada para la sede Bello / Valle de Aburrá.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas",
+            "Administración en Seguridad y Salud en el Trabajo"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Infantil",
+            "Licenciatura en Educación Física, Recreación y Deporte"
+          ]
+        },
+        {
+          "carrera": "Ingeniería civil",
+          "programas": [
+            "Ingeniería civil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Tecnología en Gestión Logística"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Social"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Trabajo social"
+          ]
+        }
+      ],
+      "totalProgramas": 13
+    },
+    {
+      "id": "americana",
+      "nombre": "Corporación Universitaria Americana",
+      "sigla": "Americana",
+      "tipo": "Privada",
+      "web": "https://americana.edu.co/medellin/",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales",
+            "Tecnología en Gestión Logística y de Comercio Internacional",
+            "Técnica Profesional en Procesos Logísticos y de Comercio Exterior"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Técnica Profesional en Procesos Contables",
+            "Contaduría Pública",
+            "Tecnología en Gestión Contable"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Pedagogía de la Primera Infancia"
+          ]
+        },
+        {
+          "carrera": "Gestión hotelera y turismo",
+          "programas": [
+            "Técnica Profesional en Procesos Turísticos y Hoteleros",
+            "Tecnología en Gestión de Turismo y Hotelería",
+            "Administración Turística y Hotelera"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Tecnología en Gestión Logística y de Comercio Internacional",
+            "Técnica Profesional en Procesos Logísticos y de Comercio Exterior"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Pedagogía de la Primera Infancia"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        }
+      ],
+      "totalProgramas": 16
+    },
+    {
+      "id": "ucolombia",
+      "nombre": "Corporación Universitaria U de Colombia",
+      "sigla": "U de Colombia",
+      "tipo": "Privada",
+      "web": "https://www.udecolombia.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Comunicación y Diseño en Ambientes Digitales"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Ciberseguridad",
+          "programas": [
+            "Tecnología en Gestión de la Seguridad Digital"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño de videojuegos",
+          "programas": [
+            "Tecnología en Desarrollo de Aplicaciones y Videojuegos"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Comunicación y Diseño en Ambientes Digitales"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Básica (MEF)",
+            "Licenciatura en Educación Física"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Licenciatura en Educación Física"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Sistemas de Información",
+            "Tecnología en Desarrollo de Aplicaciones y Videojuegos"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo e Innovación Comercial"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Sistemas de información administrativa",
+          "programas": [
+            "Sistemas de Información"
+          ]
+        }
+      ],
+      "totalProgramas": 12
+    },
+    {
+      "id": "colegiatura",
+      "nombre": "Corporación Colegiatura Colombiana",
+      "sigla": "Colegiatura",
+      "tipo": "Privada",
+      "web": "https://www.colegiatura.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño de interiores",
+          "programas": [
+            "Diseño de Espacios/Escenarios"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño Gráfico"
+          ]
+        },
+        {
+          "carrera": "Escenografía y vestuario",
+          "programas": [
+            "Diseño de Espacios/Escenarios"
+          ]
+        },
+        {
+          "carrera": "Gastronomía de autor / chef",
+          "programas": [
+            "Gastronomía y Cocina Profesional"
+          ]
+        },
+        {
+          "carrera": "Gestión de marca / branding",
+          "programas": [
+            "Comunicación Publicitaria"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación en Narrativas Transmedia"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Comunicación Publicitaria"
+          ]
+        }
+      ],
+      "totalProgramas": 6
+    },
+    {
+      "id": "poli-medellin",
+      "nombre": "Politécnico Grancolombiano - Sede Medellín",
+      "sigla": "Poli",
+      "tipo": "Privada",
+      "web": "https://www.poli.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Diseño Gráfico"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Tecnología en Mercadeo y Publicidad",
+            "Mercadeo y Publicidad"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Digital"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Tecnología en Mercadeo y Publicidad",
+            "Mercadeo y Publicidad"
+          ]
+        }
+      ],
+      "totalProgramas": 12
+    },
+    {
+      "id": "ceipa",
+      "nombre": "CEIPA Business School",
+      "sigla": "CEIPA",
+      "tipo": "Privada",
+      "web": "https://ceipa.edu.co",
+      "cobertura": "completa",
+      "nota": "Sede Sabaneta / Medellín.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Ingeniería Financiera y de Riesgo",
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Estadística y Ciencia de Datos"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ingeniería Ambiental"
+          ]
+        },
+        {
+          "carrera": "Comercio electrónico / E-commerce",
+          "programas": [
+            "Marketing Digital"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Administración de Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Administración de Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Estadística",
+          "programas": [
+            "Estadística y Ciencia de Datos"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Ingeniería Financiera y de Riesgo",
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Gestión de RRHH (administrativa)",
+          "programas": [
+            "Administración Humana"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Administración de Mercadeo",
+            "Marketing Digital"
+          ]
+        },
+        {
+          "carrera": "Recursos humanos (orientación a personas)",
+          "programas": [
+            "Administración Humana"
+          ]
+        }
+      ],
+      "totalProgramas": 14
+    },
+    {
+      "id": "uam",
+      "nombre": "Institución Universitaria Visión de las Américas",
+      "sigla": "UAM",
+      "tipo": "Privada",
+      "web": "https://uam.edu.co",
+      "cobertura": "completa",
+      "nota": "Programas presenciales confirmados en Medellín.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Odontología",
+          "programas": [
+            "Odontología"
+          ]
+        },
+        {
+          "carrera": "Medicina veterinaria",
+          "programas": [
+            "Medicina Veterinaria y Zootecnia"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Medicina Veterinaria y Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 4
+    },
+    {
+      "id": "ucn",
+      "nombre": "Fundación Universitaria Católica del Norte",
+      "sigla": "UCN",
+      "tipo": "Privada",
+      "web": "https://www.ucn.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Arte Digital"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Asistencia espiritual / capellanía",
+          "programas": [
+            "Teología"
+          ]
+        },
+        {
+          "carrera": "Banca y microfinanzas",
+          "programas": [
+            "Tecnología en Gestión de Servicios Financieros"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Ingeniería en Analítica de Datos",
+            "Tecnología en Gestión de Big Data"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ingeniería Ambiental"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Básica Primaria",
+            "Licenciatura en Educación Infantil",
+            "Licenciatura en Literatura y Lengua Castellana"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería Informática",
+            "Tecnología en Desarrollo de Software"
+          ]
+        },
+        {
+          "carrera": "Ingeniería forestal",
+          "programas": [
+            "Tecnología en Gestión de Plantaciones Forestales"
+          ]
+        },
+        {
+          "carrera": "Letras / Escritura creativa",
+          "programas": [
+            "Licenciatura en Literatura y Lengua Castellana"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Digital"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Trabajo social"
+          ]
+        }
+      ],
+      "totalProgramas": 22
+    },
+    {
+      "id": "asa",
+      "nombre": "Corporación Academia Superior de Artes",
+      "sigla": "ASA",
+      "tipo": "Privada",
+      "web": "https://www.academiasuperiordeartes.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Tecnología en Animación para Medios Digitales",
+            "Tecnología en Edición y Animación de Medios Audiovisuales"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Técnica Profesional en Delineante Constructor"
+          ]
+        },
+        {
+          "carrera": "Cine y realización audiovisual",
+          "programas": [
+            "Tecnología en Edición y Animación de Medios Audiovisuales"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Tecnología en Gestión en Diseño de Moda",
+            "Tecnología en Diseño de Modas",
+            "Técnica Profesional en Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño de interiores",
+          "programas": [
+            "Tecnología en Intervención de Espacios y Ambientes",
+            "Técnica Profesional en Diseño y Decoración de Espacios y Ambientes"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Tecnología en Gestión en Diseño de Moda",
+            "Tecnología en Diseño de Modas",
+            "Técnica Profesional en Diseño de Modas"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Tecnología en Producción de Contenidos Gráficos Digitales",
+            "Técnica Profesional en Diseño de Artes Gráficas"
+          ]
+        }
+      ],
+      "totalProgramas": 10
+    },
+    {
+      "id": "atec",
+      "nombre": "Corporación Academia Tecnológica de Colombia",
+      "sigla": "ATEC",
+      "tipo": "Privada",
+      "web": "https://www.atec.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Mecánica automotriz",
+          "programas": [
+            "Tecnología en Mecánica Automotriz"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Tecnología en Sistemas de Información"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Tecnología en Diseño Gráfico"
+          ]
+        }
+      ],
+      "totalProgramas": 3
+    },
+    {
+      "id": "lasallista",
+      "nombre": "Corporación Universitaria Lasallista",
+      "sigla": "Unilasallista",
+      "tipo": "Privada",
+      "web": "https://www.unilasallista.edu.co",
+      "cobertura": "completa",
+      "nota": "Sede Caldas / Área Metropolitana de Medellín.",
+      "carreras": [
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de Empresas Agropecuarias",
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Ingeniería Ambiental"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería Informática"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Medicina veterinaria",
+          "programas": [
+            "Medicina veterinaria"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Educación Infantil"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación y Periodismo"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Zootecnia",
+          "programas": [
+            "Zootecnia"
+          ]
+        }
+      ],
+      "totalProgramas": 11
+    },
+    {
+      "id": "unisabaneta",
+      "nombre": "Corporación Universitaria de Sabaneta J. Emilio Valderrama",
+      "sigla": "Unisabaneta",
+      "tipo": "Privada",
+      "web": "https://www.unisabaneta.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas",
+            "Tecnología en Administración y Mercadeo Agropecuario"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Tecnología en Administración y Mercadeo Agropecuario"
+          ]
+        }
+      ],
+      "totalProgramas": 6
+    },
+    {
+      "id": "san-martin",
+      "nombre": "Fundación Universitaria San Martín",
+      "sigla": "San Martín",
+      "tipo": "Privada",
+      "web": "https://sanmartin.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Medicina",
+          "programas": [
+            "Medicina"
+          ]
+        },
+        {
+          "carrera": "Odontología",
+          "programas": [
+            "Odontología"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de Empresas (distancia/presencial)"
+          ]
+        }
+      ],
+      "totalProgramas": 3
+    },
+    {
+      "id": "esap",
+      "nombre": "Escuela Superior de Administración Pública - Territorial Antioquia",
+      "sigla": "ESAP",
+      "tipo": "Pública",
+      "web": "https://www.esap.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración Pública Territorial"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Administración Pública Territorial"
+          ]
+        }
+      ],
+      "totalProgramas": 1
+    },
+    {
+      "id": "unad",
+      "nombre": "Universidad Nacional Abierta y a Distancia - CEAD Medellín",
+      "sigla": "UNAD",
+      "tipo": "Pública",
+      "web": "https://www.unad.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración de Empresas"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de empresas"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Inglés como Lengua Extranjera",
+            "Licenciatura en Matemáticas",
+            "Licenciatura en Filosofía",
+            "Licenciatura en Etnoeducación",
+            "Licenciatura en Pedagogía Infantil"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Ingeniería de Telecomunicaciones"
+          ]
+        },
+        {
+          "carrera": "Pedagogía infantil / preescolar",
+          "programas": [
+            "Licenciatura en Pedagogía Infantil"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Técnico en electromecánica",
+          "programas": [
+            "Tecnología en Automatización Electrónica Industrial"
+          ]
+        }
+      ],
+      "totalProgramas": 13
+    },
+    {
+      "id": "sena-antioquia",
+      "nombre": "SENA - Regional Antioquia",
+      "sigla": "SENA",
+      "tipo": "Pública",
+      "web": "https://www.sena.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Tecnología en Gestión Administrativa",
+            "Técnico en Asistencia Administrativa"
+          ]
+        },
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Tecnología en Gestión Empresarial"
+          ]
+        },
+        {
+          "carrera": "Animación digital",
+          "programas": [
+            "Tecnología en Desarrollo Multimedia y Web"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (diseño)",
+          "programas": [
+            "Técnico en Dibujo Arquitectónico"
+          ]
+        },
+        {
+          "carrera": "Arquitectura (obra y construcción)",
+          "programas": [
+            "Técnico en Construcción de Edificaciones"
+          ]
+        },
+        {
+          "carrera": "Banca y microfinanzas",
+          "programas": [
+            "Tecnología en Gestión Bancaria y de Entidades Financieras"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Tecnología en Prevención y Control Ambiental"
+          ]
+        },
+        {
+          "carrera": "Comercio y ventas (administración)",
+          "programas": [
+            "Técnico en Asesoría Comercial"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Tecnología en Gestión Contable y de Información Financiera",
+            "Técnico en Contabilización de Operaciones Comerciales y Financieras"
+          ]
+        },
+        {
+          "carrera": "Control de calidad",
+          "programas": [
+            "Tecnología en Coordinación en Sistemas Integrados de Gestión"
+          ]
+        },
+        {
+          "carrera": "Corretaje de seguros",
+          "programas": [
+            "Tecnología en Gestión Integral del Riesgo en Seguros"
+          ]
+        },
+        {
+          "carrera": "Diseño de indumentaria",
+          "programas": [
+            "Tecnología en Desarrollo de Colecciones para la Industria de la Moda"
+          ]
+        },
+        {
+          "carrera": "Diseño de moda / Estilismo",
+          "programas": [
+            "Tecnología en Desarrollo de Colecciones para la Industria de la Moda"
+          ]
+        },
+        {
+          "carrera": "Diseño gráfico",
+          "programas": [
+            "Tecnología en Desarrollo de Medios Gráficos Visuales",
+            "Tecnología en Desarrollo Multimedia y Web"
+          ]
+        },
+        {
+          "carrera": "Educación física / Kinesiología",
+          "programas": [
+            "Tecnología en Entrenamiento Deportivo"
+          ]
+        },
+        {
+          "carrera": "Electricista",
+          "programas": [
+            "Tecnología en Electricidad Industrial",
+            "Técnico en Mantenimiento e Instalación de Sistemas Solares Fotovoltaicos"
+          ]
+        },
+        {
+          "carrera": "Emprendimiento / negocios propios",
+          "programas": [
+            "Tecnología en Gestión Empresarial"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Tecnología en Gestión de Negocios Fiduciarios"
+          ]
+        },
+        {
+          "carrera": "Gastronomía de autor / chef",
+          "programas": [
+            "Técnico en Cocina"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Técnico en Asesoría Comercial"
+          ]
+        },
+        {
+          "carrera": "Gestión de RRHH (administrativa)",
+          "programas": [
+            "Tecnología en Gestión del Talento Humano",
+            "Técnico en Recursos Humanos"
+          ]
+        },
+        {
+          "carrera": "Gestión deportiva",
+          "programas": [
+            "Tecnología en Entrenamiento Deportivo"
+          ]
+        },
+        {
+          "carrera": "Gestión documental",
+          "programas": [
+            "Tecnología en Gestión Documental"
+          ]
+        },
+        {
+          "carrera": "Gestión hotelera y turismo",
+          "programas": [
+            "Tecnología en Guianza Turística",
+            "Técnico en Servicio de Restaurante y Bar"
+          ]
+        },
+        {
+          "carrera": "Ingeniería agronómica",
+          "programas": [
+            "Técnico en Producción Agropecuaria"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en energías renovables",
+          "programas": [
+            "Técnico en Mantenimiento e Instalación de Sistemas Solares Fotovoltaicos"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Tecnología en Análisis y Desarrollo de Software",
+            "Técnico en Programación de Software",
+            "Técnico en Sistemas",
+            "Tecnología en Gestión de Redes de Datos"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en telecomunicaciones",
+          "programas": [
+            "Tecnología en Gestión de Redes de Datos"
+          ]
+        },
+        {
+          "carrera": "Logística",
+          "programas": [
+            "Tecnología en Gestión Integral del Transporte",
+            "Tecnología en Coordinación de Procesos Logísticos"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Tecnología en Desarrollo de Procesos de Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Mecánica automotriz",
+          "programas": [
+            "Tecnología en Gestión del Mantenimiento de Automotores"
+          ]
+        },
+        {
+          "carrera": "Publicidad creativa",
+          "programas": [
+            "Tecnología en Desarrollo Publicitario"
+          ]
+        },
+        {
+          "carrera": "Recursos humanos (orientación a personas)",
+          "programas": [
+            "Tecnología en Gestión del Talento Humano"
+          ]
+        },
+        {
+          "carrera": "Secretariado ejecutivo",
+          "programas": [
+            "Técnico en Asistencia Administrativa"
+          ]
+        },
+        {
+          "carrera": "Técnico en electromecánica",
+          "programas": [
+            "Técnico en Mecánica de Maquinaria Industrial"
+          ]
+        }
+      ],
+      "totalProgramas": 36
+    },
+    {
+      "id": "debora-arango",
+      "nombre": "Escuela Superior Tecnológica de Artes Débora Arango",
+      "sigla": "ETDA",
+      "tipo": "Pública",
+      "web": "https://www.tecnologicodeartes.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Bellas artes",
+          "programas": [
+            "Tecnología en Gestión y Producción Creativa para las Prácticas Visuales",
+            "Técnica Profesional en Producción de Objetos para las Prácticas Visuales"
+          ]
+        },
+        {
+          "carrera": "Cine y realización audiovisual",
+          "programas": [
+            "Técnica Profesional en Producción de Contenidos Audiovisuales"
+          ]
+        },
+        {
+          "carrera": "Gestión de proyectos",
+          "programas": [
+            "Técnica Profesional en Ejecución de Proyectos Culturales",
+            "Tecnología en Coordinación de Proyectos Culturales"
+          ]
+        },
+        {
+          "carrera": "Guionismo (cine y TV)",
+          "programas": [
+            "Tecnología en Actuación y Escritura de Guiones para las Prácticas Escénicas Teatrales"
+          ]
+        },
+        {
+          "carrera": "Ilustración",
+          "programas": [
+            "Tecnología en Ilustración para Productos Editoriales Multimediales"
+          ]
+        },
+        {
+          "carrera": "Música",
+          "programas": [
+            "Tecnología en Realización de Proyectos Sonoros para Contenidos Digitales",
+            "Técnica Profesional en Producción Sonora para Contenidos Digitales",
+            "Técnica Profesional en Producción para las Prácticas Musicales",
+            "Tecnología en Gestión y Ejecución Instrumental para las Prácticas Musicales"
+          ]
+        },
+        {
+          "carrera": "Teatro / Danza",
+          "programas": [
+            "Técnico Profesional en Actuación para las Prácticas Escénicas Teatrales",
+            "Tecnología en Actuación y Escritura de Guiones para las Prácticas Escénicas Teatrales"
+          ]
+        }
+      ],
+      "totalProgramas": 12
+    },
+    {
+      "id": "iue",
+      "nombre": "Institución Universitaria de Envigado",
+      "sigla": "IUE",
+      "tipo": "Pública",
+      "web": "https://www.iue.edu.co",
+      "cobertura": "completa",
+      "nota": "Catálogo de pregrado del sitio oficial (profesionales, tecnologías y técnico profesional); se omitieron Ing. Electrónica, Seguridad y Salud en el Trabajo y Técnico Profesional en Tránsito por no tener carrera canónica clara. Consulta 2026.",
+      "carreras": [
+        {
+          "carrera": "Administración (área administrativa)",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Análisis financiero",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Auditoría",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Ciencias ambientales",
+          "programas": [
+            "Tecnología en Gestión Ambiental"
+          ]
+        },
+        {
+          "carrera": "Ciencias políticas",
+          "programas": [
+            "Ciencia Política y Gestión Pública"
+          ]
+        },
+        {
+          "carrera": "Comercio exterior",
+          "programas": [
+            "Administración de Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Administración de Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Derecho",
+          "programas": [
+            "Derecho (presencial)",
+            "Derecho (virtual)"
+          ]
+        },
+        {
+          "carrera": "Finanzas / banca de inversión",
+          "programas": [
+            "Administración Financiera"
+          ]
+        },
+        {
+          "carrera": "Gerencia comercial / ventas",
+          "programas": [
+            "Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Gestión de proyectos",
+          "programas": [
+            "Tecnología en Gestión de Proyectos Sociales y Comunitarios"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería Informática",
+            "Tecnología en Desarrollo de Software e Infraestructura"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería Industrial"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        },
+        {
+          "carrera": "Trabajo comunitario / ONG",
+          "programas": [
+            "Trabajo Social",
+            "Tecnología en Gestión de Proyectos Sociales y Comunitarios"
+          ]
+        },
+        {
+          "carrera": "Trabajo social",
+          "programas": [
+            "Trabajo Social"
+          ]
+        }
+      ],
+      "totalProgramas": 14
+    },
+    {
+      "id": "aaa",
+      "nombre": "Academia Antioqueña de Aviación",
+      "sigla": "AAA",
+      "tipo": "Privada",
+      "web": "https://aviacion.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Piloto aviador",
+          "programas": [
+            "Piloto Privado de Avión (PPA)",
+            "Piloto Comercial de Avión (PCA)",
+            "Habilitación IFR (instrumentos)",
+            "Pilotaje Privado",
+            "Pilotaje Comercial"
+          ]
+        }
+      ],
+      "totalProgramas": 5
+    },
+    {
+      "id": "fusbc",
+      "nombre": "Fundación Universitaria Seminario Bíblico de Colombia",
+      "sigla": "FUSBC",
+      "tipo": "Privada",
+      "web": "https://www.unisbc.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Asistencia espiritual / capellanía",
+          "programas": [
+            "Teología",
+            "Teología (virtual)"
+          ]
+        }
+      ],
+      "totalProgramas": 2
+    },
+    {
+      "id": "unac",
+      "nombre": "Universidad Adventista de Colombia",
+      "sigla": "UNAC",
+      "tipo": "Privada",
+      "web": "https://www.unac.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Asistencia espiritual / capellanía",
+          "programas": [
+            "Teología"
+          ]
+        },
+        {
+          "carrera": "Educación / Docencia",
+          "programas": [
+            "Licenciatura en Educación Infantil",
+            "Licenciatura en Música",
+            "Licenciatura en Ciencias Religiosas"
+          ]
+        },
+        {
+          "carrera": "Enfermería",
+          "programas": [
+            "Enfermería"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        }
+      ],
+      "totalProgramas": 7
+    },
+    {
+      "id": "ean",
+      "nombre": "Universidad EAN - Nodo Medellín",
+      "sigla": "EAN",
+      "tipo": "Privada",
+      "web": "https://universidadean.edu.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Administración de empresas",
+          "programas": [
+            "Administración de Empresas (Presencial / Virtual)"
+          ]
+        },
+        {
+          "carrera": "Ciencia de datos",
+          "programas": [
+            "Ingeniería en Ciencia de Datos"
+          ]
+        },
+        {
+          "carrera": "Comercio internacional",
+          "programas": [
+            "Negocios Internacionales"
+          ]
+        },
+        {
+          "carrera": "Contador público",
+          "programas": [
+            "Contaduría Pública"
+          ]
+        },
+        {
+          "carrera": "Economía",
+          "programas": [
+            "Economía"
+          ]
+        },
+        {
+          "carrera": "Gestión hotelera y turismo",
+          "programas": [
+            "Administración de Empresas Ecoturísticas / Turismo Sostenible"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en energías renovables",
+          "programas": [
+            "Ingeniería de Energías"
+          ]
+        },
+        {
+          "carrera": "Ingeniería en sistemas / informática",
+          "programas": [
+            "Ingeniería de Sistemas"
+          ]
+        },
+        {
+          "carrera": "Ingeniería industrial",
+          "programas": [
+            "Ingeniería industrial"
+          ]
+        },
+        {
+          "carrera": "Ingeniería química",
+          "programas": [
+            "Ingeniería química"
+          ]
+        },
+        {
+          "carrera": "Marketing",
+          "programas": [
+            "Mercadeo",
+            "Mercadeo y Estrategia Comercial"
+          ]
+        },
+        {
+          "carrera": "Periodismo / comunicación",
+          "programas": [
+            "Comunicación Social"
+          ]
+        },
+        {
+          "carrera": "Psicología",
+          "programas": [
+            "Psicología"
+          ]
+        }
+      ],
+      "totalProgramas": 14
+    },
+    {
+      "id": "halcones",
+      "nombre": "Escuela de Aviación Los Halcones (Halcones Aviation School)",
+      "sigla": "Halcones",
+      "tipo": "Privada",
+      "web": "https://halcones.co",
+      "cobertura": "completa",
+      "carreras": [
+        {
+          "carrera": "Piloto aviador",
+          "programas": [
+            "Pilotaje Comercial de Avión (PCA)",
+            "Piloto Privado de Avión (PPA)"
+          ]
+        }
+      ],
+      "totalProgramas": 2
+    }
+  ],
+  "sinOferta": []
+}

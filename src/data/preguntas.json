@@ -1,0 +1,512 @@
+[
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 1,
+    "text": "Las personas que me conocen dicen que soy creativo y que produzco ideas originales y divertidas."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 2,
+    "text": "Puedo inferir posibles desarrollos y consecuencias futuras a partir de la observación de una situación."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 3,
+    "text": "Me resulta más fácil expresar mis pensamientos, sensaciones y emociones con palabras."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 4,
+    "text": "Tengo un pensamiento organizado, tiendo a armar esquemas, establecer un orden y sistematizar."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 5,
+    "text": "Siempre me intereso por superar mis habilidades físicas y jugar en equipo. Siento placer realizando deportes."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 6,
+    "text": "Soy capaz de captar lo que otro siente y ayudarlo a sentirse mejor."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 7,
+    "text": "Tengo buena memoria y no me cuesta estudiar y retener fórmulas y palabras técnicas."
+  },
+  {
+    "section": "Sección 1",
+    "type": "radio",
+    "n": 8,
+    "text": "Tiendo a cuestionar todo y convenzo fácilmente a otras personas sobre la validez de mis argumentos."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 9,
+    "text": "Me estimula más la etapa de análisis de las cosas que su ejecución."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 10,
+    "text": "Soy constante en mis actividades y creo que esa es una gran virtud para lograr buenos resultados."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 11,
+    "text": "Soy sociable y desenvuelto. No me cuesta la convivencia con otros, aunque sean desconocidos."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 12,
+    "text": "Cuando voy al cine o al teatro, siempre presto atención al efecto emocional que me produce la obra."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 13,
+    "text": "En general me cuesta estar mucho tiempo en el mismo lugar; necesito cambiar de ambiente y estar en contacto con la naturaleza."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 14,
+    "text": "Me da placer mezclar y experimentar con sabores, olores y texturas."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 15,
+    "text": "Comprendo cuáles son las acciones necesarias para lograr determinado resultado; reconozco cuándo una tarea es previa."
+  },
+  {
+    "section": "Sección 2",
+    "type": "radio",
+    "n": 16,
+    "text": "Me gusta analizar los procesos y las cosas para mejorarlas u optimizar su aplicación."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 17,
+    "text": "Dibujo o pinto en forma creativa. Me gustan las manualidades y creo que son una buena vía de expresión."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 18,
+    "text": "Me gusta escribir. En general mis trabajos son largos y están bien organizados."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 19,
+    "text": "Me encanta organizar eventos y reuniones. Siempre soy el que organiza las fiestas, competencias y salidas, y reparte las tareas para que todo salga bien."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 20,
+    "text": "Me gusta explorar, descubrir e investigar para aprender cosas nuevas."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 21,
+    "text": "En general soy decidido y no me cuesta tomar decisiones importantes."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 22,
+    "text": "Escucho atentamente los problemas que me plantean mis amigos. Soy perceptivo y siempre trato de ayudar."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 23,
+    "text": "Necesito constantes desafíos. Los que me conocen dicen que tengo espíritu emprendedor."
+  },
+  {
+    "section": "Sección 3",
+    "type": "radio",
+    "n": 24,
+    "text": "Soy esencialmente práctico. Si no visualizo los resultados y le veo la aplicación al asunto, no me interesa."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 25,
+    "text": "Prefiero resolver ejercicios que impliquen un razonamiento lógico antes que estudiar contenidos verbales."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 26,
+    "text": "Hago deportes y ejercicios. Considero que esas actividades son imprescindibles en mi vida."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 27,
+    "text": "Me interesan más los misterios de la naturaleza que los secretos de la tecnología."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 28,
+    "text": "Me actualizo respecto de los avances tecnológicos y me intereso por investigar y conocer."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 29,
+    "text": "Los programas de deportes son mis preferidos en la TV."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 30,
+    "text": "Me atraen las ferias de diseño y de objetos de vanguardia."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 31,
+    "text": "Me motiva conocer acerca de las costumbres, cultura, forma de vida y trabajo de personas que viven en otras partes del mundo."
+  },
+  {
+    "section": "Sección 4",
+    "type": "radio",
+    "n": 32,
+    "text": "Me atrae conocer los procesos y las áreas que hacen funcionar a las empresas."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 33,
+    "text": "Me apasiona conocer acerca del arte y sus exponentes."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 34,
+    "text": "Me gusta planificar y organizar actividades para que la gente se divierta."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 35,
+    "text": "En general me intereso por las dificultades que ha tenido que atravesar la humanidad y cómo las ha superado."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 36,
+    "text": "Me apasiona leer y no me importa si el libro tiene muchas páginas; para mí es un gran entretenimiento."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 37,
+    "text": "Me interesan los programas del canal History Channel."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 38,
+    "text": "Cuando observo producciones (cuadros, películas, esculturas) me pregunto cómo se hace para lograr ciertos efectos."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 39,
+    "text": "Soy creativo a la hora de organizar una salida. Me gusta agasajar a las personas y sorprenderlas."
+  },
+  {
+    "section": "Sección 5",
+    "type": "radio",
+    "n": 40,
+    "text": "Me gustaría hacer un curso de primeros auxilios para poder intervenir ante una emergencia."
+  },
+  {
+    "section": "Sección 6",
+    "type": "radio",
+    "n": 41,
+    "text": "Me siento identificado con el pensamiento de algunos filósofos y escritores."
+  },
+  {
+    "section": "Sección 6",
+    "type": "radio",
+    "n": 42,
+    "text": "Me gusta viajar. Sería feliz si lograra tener un trabajo en el que pasara mucho tiempo conociendo lugares."
+  },
+  {
+    "section": "Sección 6",
+    "type": "radio",
+    "n": 43,
+    "text": "Me encanta estudiar el cuerpo humano y conocer cómo funciona. Además, no me impresiona la sangre."
+  },
+  {
+    "section": "Sección 6",
+    "type": "radio",
+    "n": 44,
+    "text": "Me interesan las actividades en las que tenga que dirigir, planificar y organizar."
+  },
+  {
+    "section": "Sección 6",
+    "type": "checkbox",
+    "n": 45,
+    "text": "Si mi blog fuera temático, trataría acerca de:",
+    "opts": [
+      "Las empresas y sus planes para la optimización de los recursos energéticos.",
+      "Las acciones realizadas por las empresas para promover el desarrollo profesional en madres solteras.",
+      "Las organizaciones y las nuevas formas de fidelizar a sus empleados apostando a su calidad de vida.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 6",
+    "type": "checkbox",
+    "n": 46,
+    "text": "Si editara un periódico, escribiría un artículo relativo a:",
+    "opts": [
+      "La importancia de la expresión artística en el desarrollo de la identidad de los pueblos.",
+      "La arqueología urbana como forma de aprender acerca de la historia cultural de una ciudad.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 6",
+    "type": "radio",
+    "n": 47,
+    "text": "Estaría dispuesto a renunciar a un momento placentero para ofrecer mi servicio como profesional."
+  },
+  {
+    "section": "Sección 6",
+    "type": "radio",
+    "n": 48,
+    "text": "Para mí es altamente relevante que mi profesión me asegure una salida laboral."
+  },
+  {
+    "section": "Sección 7",
+    "type": "radio",
+    "n": 49,
+    "text": "Creo que nunca me aburriría si mi trabajo se relaciona con el cuidado y preservación de los recursos naturales."
+  },
+  {
+    "section": "Sección 7",
+    "type": "radio",
+    "n": 50,
+    "text": "Si pudiera elegir, pasaría mucho tiempo diseñando novedosos objetos o edificios en mi computadora."
+  },
+  {
+    "section": "Sección 7",
+    "type": "radio",
+    "n": 51,
+    "text": "Me interesaría implementar procesos que organicen las tareas de los empleados de una empresa."
+  },
+  {
+    "section": "Sección 7",
+    "type": "radio",
+    "n": 52,
+    "text": "Creo que el dinero no es lo más importante a tener en cuenta en la elección de una carrera."
+  },
+  {
+    "section": "Sección 7",
+    "type": "radio",
+    "n": 53,
+    "text": "Me sentiría a gusto brindando mis servicios profesionales a niños y ancianos."
+  },
+  {
+    "section": "Sección 7",
+    "type": "radio",
+    "n": 54,
+    "text": "Elegiría una carrera cuyo instrumento de trabajo fuera la utilización de un idioma extranjero."
+  },
+  {
+    "section": "Sección 7",
+    "type": "checkbox",
+    "n": 55,
+    "text": "Integraría un equipo de trabajo encargado de producir un audiovisual sobre:",
+    "opts": [
+      "La práctica de deportes y su influencia positiva en el estado de ánimo de las personas.",
+      "Los pensadores del siglo XX y su aporte a la gestión de las organizaciones.",
+      "Las mascotas y su incidencia en la calidad de vida de las personas no videntes.",
+      "El uso de la PC como herramienta para el control de los procesos industriales.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 7",
+    "type": "checkbox",
+    "n": 56,
+    "text": "Si formara parte en el proyecto de fabricación de un producto, mi mirada haría hincapié en:",
+    "opts": [
+      "Que tenga la mayor duración y resistencia.",
+      "Que tenga una óptima relación calidad-precio.",
+      "Que tenga un envase muy atractivo y con un diseño innovador.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 57,
+    "text": "Me gustaría profundizar en el tema de:",
+    "opts": [
+      "El hombre y su incidencia negativa en el medio ambiente.",
+      "El hombre como productor de bienes y servicios.",
+      "El hombre en la búsqueda de nuevos lenguajes para la comunicación.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 58,
+    "text": "Tomaría parte en un equipo encargado de:",
+    "opts": [
+      "El desarrollo de campañas de prevención de enfermedades cardiovasculares.",
+      "La creación de un nuevo método para el archivo de libros, revistas y e-books en diferentes soportes.",
+      "La implementación de un programa de caminatas y ejercicios para la prevención de la obesidad.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 59,
+    "text": "Sería importante destacarme como:",
+    "opts": [
+      "Director de una investigación técnico-científica.",
+      "Gerente general de una empresa reconocida por su responsabilidad social.",
+      "Un deportista famoso por su destreza física y su ética profesional.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 60,
+    "text": "Me gustaría competir en:",
+    "opts": [
+      "Un concurso de creación de esculturas.",
+      "Un concurso de invención de sistemas de seguridad para la industria alimentaria.",
+      "Un concurso de gimnasia acrobática.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 61,
+    "text": "Lo principal de mi trabajo quisiera que sea:",
+    "opts": [
+      "Resolver los problemas técnicos de una empresa del rubro automotriz.",
+      "Ayudar a personas con dificultades físicas o emocionales.",
+      "Desarrollar y coordinar los programas de recreación para los socios de un club.",
+      "Realizar investigaciones para mejorar la calidad de vida de los animales que viven en el campo.",
+      "Recibir y atender turistas en un hotel 5 estrellas.",
+      "Clasificar, archivar e investigar los materiales de la biblioteca de un museo de antropología.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 62,
+    "text": "Me interesaría capacitarme en:",
+    "opts": [
+      "El diagnóstico y tratamiento de los problemas del lenguaje.",
+      "El diseño de indumentaria.",
+      "La dirección de hoteles boutique.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 63,
+    "text": "Me gustaría ser:",
+    "opts": [
+      "Editor y coordinador de la producción de una gran editorial.",
+      "Comentarista de una columna deportiva en la radio de mi ciudad.",
+      "Especialista en el diseño y reparación de programas informáticos.",
+      "Guía de naturaleza, enseñándole a la gente a cuidar y proteger la flora y la fauna.",
+      "Asistente personal de un grupo de gerentes.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 8",
+    "type": "checkbox",
+    "n": 64,
+    "text": "En el futuro me gustaría formar parte en la organización y puesta en marcha de:",
+    "opts": [
+      "Una institución que brinde servicios a personas con movilidad reducida.",
+      "Un teatro conformado por actores y actrices de cine independiente.",
+      "Una empresa dedicada a la implementación de tecnologías para sus procesos logísticos.",
+      "Una universidad que capacite a profesionales en habilidades de liderazgo y negociación.",
+      "Ninguna de las opciones."
+    ]
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 65,
+    "text": "En el futuro me imagino trabajando en lugares relacionados con la cultura y el arte."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 66,
+    "text": "Me trasladaría a una zona agrícola-ganadera para ejercer mi profesión."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 67,
+    "text": "Me imagino trabajando en ámbitos variados; no podría trabajar encerrado en una oficina ni pasar mucho tiempo en el mismo lugar."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 68,
+    "text": "Me encantaría desempeñar mis tareas al aire libre, lo necesito y me hace bien."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 69,
+    "text": "Me gustaría desempeñarme en la planta industrial de una empresa."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 70,
+    "text": "Me interesaría realizar mi trabajo rodeado de médicos, científicos e investigadores."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 71,
+    "text": "Me gustaría tener un trabajo en el que tuviera que compartir espacios y tareas con profesionales de la salud."
+  },
+  {
+    "section": "Sección 9",
+    "type": "radio",
+    "n": 72,
+    "text": "Me gustaría trabajar en un lugar donde se realicen actividades de investigación y desarrollo."
+  }
+]
