@@ -1,0 +1,124 @@
+{
+  "categories": [
+    {
+      "id": "financieros",
+      "emoji": "💰",
+      "tab": "Financieros",
+      "title": "Life Hacks Financieros",
+      "desc": "Trucos para ahorrar y controlar tus finanzas sin depender de la fuerza de voluntad.",
+      "hacks": [
+        {
+          "emoji": "⏳",
+          "title": "La regla de las 48 horas",
+          "resumen": "Espera 48 horas antes de pagar lo que no necesitas.",
+          "text": "Para evitar gastos innecesarios, cuando sientas el impulso de comprar un artículo que no sea de primera necesidad en una tienda online, agrégalo al carrito de compras pero oblígate a esperar exactamente 48 horas antes de realizar el pago; esto sirve para romper la respuesta automática de dopamina de tu cerebro ante la novedad, dándote el tiempo necesario para evaluar con lógica fría si realmente necesitas el producto o si solo era un antojo pasajero."
+        },
+        {
+          "emoji": "🏦",
+          "title": "Automatizar el ahorro",
+          "resumen": "Programa una transferencia y págate a ti primero.",
+          "text": "Ingresa a la banca en línea de tu cuenta principal y programa una transferencia automática que mueva un porcentaje fijo de tus ingresos (como el 10%) hacia una cuenta secundaria el mismo día en que recibes tu sueldo; esto sirve para aplicar el principio financiero de \"pagarte a ti mismo primero\", obligándote a adaptar tu presupuesto diario al saldo restante y garantizando que ahorres mes con mes sin tener que depender de tu fuerza de voluntad."
+        },
+        {
+          "emoji": "🙈",
+          "title": "La cuenta bancaria \"escondida\"",
+          "resumen": "Pon fricción entre tú y tus ahorros para no gastarlos.",
+          "text": "Abre una cuenta de ahorros en un banco totalmente diferente al que usas a diario, no solicites una tarjeta de débito física para ella y desinstala o esconde su aplicación móvil de la pantalla de inicio de tu teléfono; esto sirve para crear fricción deliberada en tus hábitos, haciendo que retirar o transferir ese dinero requiera tanto esfuerzo y contraseñas que terminarás reduciendo a cero la tentación de gastar tus ahorros en caprichos del momento."
+        },
+        {
+          "emoji": "📋",
+          "title": "Inventario antes del pago",
+          "resumen": "Revisa lo que ya tienes antes de que llegue tu sueldo.",
+          "text": "Dos días antes de recibir tu próximo sueldo, dedica quince minutos a revisar a fondo tu alacena, el refrigerador y tu clóset para anotar todo lo que aún tienes disponible; esto sirve para contrarrestar el sesgo psicológico de la holgura económica que ocurre al ver dinero fresco en la cuenta, evitando que salgas corriendo a comprar ropa que no necesitas o alimentos duplicados que terminarán venciéndose en la basura."
+        }
+      ]
+    },
+    {
+      "id": "economicos",
+      "emoji": "🛒",
+      "tab": "Económicos",
+      "title": "Life Hacks Económicos",
+      "desc": "Estrategias para gastar menos en el supermercado y en tus compras del día a día.",
+      "hacks": [
+        {
+          "emoji": "🏷️",
+          "title": "Comprar por precio unitario",
+          "resumen": "Compara el precio por kilo o litro, no el del empaque.",
+          "text": "Cuando camines por los pasillos del supermercado, ignora el precio grande del empaque y busca en la esquina inferior de la etiqueta del estante el número pequeño que indica el \"precio por kilo\" o \"precio por litro\"; esto sirve para descubrir el valor real del producto y ganarle a las estrategias de shrinkflation (reducción de tamaño), permitiéndote identificar cuál marca te da más cantidad real por cada centavo invertido."
+        },
+        {
+          "emoji": "🛒",
+          "title": "Mirar las zonas extremas del estante",
+          "resumen": "Lo más barato suele estar muy arriba o muy abajo.",
+          "text": "Al buscar un producto en el supermercado, evita tomar lo primero que tienes enfrente y fuerza tu vista a revisar únicamente las repisas que están muy abajo (cerca del suelo) o muy arriba (por encima de tu cabeza); esto sirve para ahorrar entre un 20% y un 40% en tu cuenta final, ya que los supermercados colocan los productos más caros y de marcas famosas a la altura de los ojos cobrando comisiones a las empresas, dejando las opciones genéricas y económicas escondidas en los extremos."
+        },
+        {
+          "emoji": "🧮",
+          "title": "La regla del costo por uso (Cost-Per-Wear)",
+          "resumen": "Divide el precio entre las veces que lo vas a usar.",
+          "text": "Antes de pasar tu tarjeta para pagar una prenda de ropa, calzado o un aparato tecnológico costoso, divide mentalmente su precio total entre la cantidad estimada de veces que calculas que lo vas a utilizar en tu vida; esto sirve para proteger tu bolsillo de las falsas ofertas de la moda rápida, ayudándote a entender que una chaqueta buena de $100 dólares que usarás 100 veces es mucho más económica ($1 por uso) que un vestido de fiesta de $30 dólares que solo te pondrás una vez ($30 por uso)."
+        }
+      ]
+    },
+    {
+      "id": "productividad",
+      "emoji": "⚡",
+      "tab": "Productividad",
+      "title": "Life Hacks de Productividad",
+      "desc": "Técnicas para estudiar mejor, vencer la procrastinación y organizar tu tiempo.",
+      "hacks": [
+        {
+          "emoji": "🧠",
+          "title": "La técnica Feynman",
+          "resumen": "Explícalo como a un niño de 8 años y detecta tus vacíos.",
+          "text": "Cuando estés estudiando un tema complejo, cierra los apuntes e intenta explicárselo en voz alta a un niño imaginario de 8 años o a un amigo utilizando palabras extremadamente sencillas y analogías cotidianas; esto sirve para identificar al instante los vacíos reales en tu conocimiento, ya que te obliga a abandonar los tecnicismos memorizados y ayuda a tu cerebro a estructurar la información de forma lógica, acelerando el aprendizaje profundo."
+        },
+        {
+          "emoji": "⏱️",
+          "title": "La regla de los 2 minutos (Efecto Zeigarnik)",
+          "resumen": "Empieza solo 2 minutos y rompe la inercia.",
+          "text": "Si tienes una tarea enorme que te da demasiada pereza empezar, abre el archivo o acomoda tus herramientas y comprométete a trabajar en ella durante solo dos minutos cronometrados; esto sirve para vencer la procrastinación de raíz, ya que el cerebro humano experimenta una ligera tensión psicológica ante las cosas que dejamos a medias y, una vez rota la barrera de la inercia inicial, la mente querrá continuar trabajando de forma natural hasta terminarlo."
+        },
+        {
+          "emoji": "🗓️",
+          "title": "Bloqueo de tiempo (Time Blocking)",
+          "resumen": "Asigna horas cerradas a cada tarea en tu calendario.",
+          "text": "Abre tu calendario digital o de papel y, en lugar de escribir una lista infinita de pendientes, asigna bloques de horas específicos y cerrados para realizar cada actividad del día (por ejemplo: de 2:00 pm a 3:00 pm redactar el informe); esto sirve para eliminar la ansiedad y la multitarea destructiva, ya que le da a tu mente un marco de tiempo realista para enfocarse en un solo objetivo a la vez, aumentando tu velocidad de entrega."
+        }
+      ]
+    },
+    {
+      "id": "hogar",
+      "emoji": "🏠",
+      "tab": "Hogar",
+      "title": "Life Hacks para el Hogar",
+      "desc": "Trucos prácticos de limpieza y cocina para el día a día en casa.",
+      "hacks": [
+        {
+          "emoji": "🍋",
+          "title": "Limpieza express de microondas",
+          "resumen": "Vapor con limón: sin tallar y sin químicos.",
+          "text": "Llena un tazón apto para microondas con agua y unas rodajas de limón fresco, caliéntalo a máxima potencia durante 5 minutos hasta que hierva y deja la puerta cerrada por otros 2 minutos antes de pasar un paño suave por el interior; esto sirve para arrancar la grasa y la comida pegada sin necesidad de tallar ni usar químicos costosos, aprovechando que el vapor ablanda la suciedad mientras que el ácido cítrico del limón desengrasa y elimina los malos olores."
+        },
+        {
+          "emoji": "🧵",
+          "title": "Cortar con hilo dental",
+          "resumen": "Rebanadas perfectas de pasteles, queso o aguacate.",
+          "text": "Toma un trozo largo de hilo dental limpio y sin sabor, ténsalo con ambas manos y deslízalo firmemente de arriba hacia abajo a través de alimentos blandos como pasteles, bloques de queso, rollos de canela o aguacates; esto sirve para obtener rebanadas perfectas y con presentación profesional, ya que el hilo es tan delgado que no genera la fricción lateral que tienen los cuchillos tradicionales, evitando que la comida se aplaste o se desmorone."
+        },
+        {
+          "emoji": "🍞",
+          "title": "Revivir el pan duro",
+          "resumen": "Agua del grifo y horno: vuelve a quedar crujiente.",
+          "text": "Pasa una pieza de pan viejo y duro rápidamente por debajo del chorro de agua del grifo para humedecer ligeramente su corteza exterior, y luego colócala dentro del horno precalentado a 180°C durante unos 5 a 7 minutos; esto sirve para devolverle al pan una textura crujiente por fuera y sumamente esponjosa por dentro, ya que el calor evapora el agua inyectada, haciendo que penetre el migajón y suavice los almidones que se habían cristalizado por el tiempo."
+        },
+        {
+          "emoji": "👕",
+          "title": "Renovación aspecto cuello de camisa",
+          "resumen": "Un truco con agua caliente para cuellos doblados.",
+          "text": "Cuando una camiseta tenga el cuello doblado y largo, mételo 3 minutos en agua hirviendo y déjalo secar; cuando esté seco se va a ver nuevo."
+        }
+      ]
+    }
+  ]
+}
