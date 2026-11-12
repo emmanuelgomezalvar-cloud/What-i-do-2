@@ -1,0 +1,55 @@
+import type { Cat, Scores } from "@/lib/riasec";
+import { CATEGORY_NAMES } from "@/lib/site";
+
+const HEX_HUES: Record<Cat, number> = { R: 14, I: 215, A: 285, S: 150, E: 38, C: 185 };
+const ORDEN: Cat[] = ["R", "I", "A", "S", "E", "C"];
+
+/** Hexágono de Holland (mismo dibujo que el sitio original). */
+export function Hexagon({ puntajes, codigo }: { puntajes: Scores; codigo: string }) {
+  const MAX = 34, cx = 200, cy = 190, radio = 120;
+  const punto = (i: number, f: number): [number, number] => {
+    const ang = -Math.PI / 2 + (i * Math.PI) / 3;
+    return [cx + Math.cos(ang) * radio * f, cy + Math.sin(ang) * radio * f];
+  };
+  const fmt = (p: number[]) => p.map((n) => n.toFixed(1)).join(",");
+  const frac = (c: Cat) => Math.max(0, Math.min(MAX, puntajes[c] || 0)) / MAX;
+  const inten = (c: Cat) => Math.pow(frac(c), 0.7);
+  const vivo = (c: Cat) => `hsl(${HEX_HUES[c]} ${Math.round(30 + 65 * inten(c))}% ${Math.round(80 - 32 * inten(c))}%)`;
+  const tinta = (c: Cat) => `hsl(${HEX_HUES[c]} 70% ${inten(c) > 0.5 ? 36 : 42}%)`;
+  const dominantes = codigo.split("");
+
+  const anillos = [1, 0.75, 0.5, 0.25].map((f, k) =>
+    `<polygon points="${ORDEN.map((_, i) => fmt(punto(i, f))).join(" ")}" class="hx-ring ${k % 2 ? "hx-ring-b" : "hx-ring-a"}"/>`).join("");
+  const ejes = ORDEN.map((_, i) =>
+    `<line x1="${cx}" y1="${cy}" x2="${punto(i, 1)[0].toFixed(1)}" y2="${punto(i, 1)[1].toFixed(1)}" class="hx-axis"/>`).join("");
+  let defs = "", sectores = "";
+  ORDEN.forEach((c, i) => {
+    const d = ORDEN[(i + 1) % 6]!;
+    const p1 = punto(i, frac(c)), p2 = punto((i + 1) % 6, frac(d));
+    const media = (inten(c) + inten(d)) / 2;
+    defs += `<linearGradient id="hxg${i}" gradientUnits="userSpaceOnUse" x1="${p1[0].toFixed(1)}" y1="${p1[1].toFixed(1)}" x2="${p2[0].toFixed(1)}" y2="${p2[1].toFixed(1)}"><stop offset="0" stop-color="hsl(${HEX_HUES[c]} 90% ${Math.round(70 - 22 * inten(c))}%)"/><stop offset="1" stop-color="hsl(${HEX_HUES[d]} 90% ${Math.round(70 - 22 * inten(d))}%)"/></linearGradient>`;
+    sectores += `<polygon points="${cx},${cy} ${fmt(p1)} ${fmt(p2)}" fill="url(#hxg${i})" fill-opacity="${(0.3 + 0.6 * media).toFixed(2)}" stroke="url(#hxg${i})" stroke-width="2.5" stroke-linejoin="round"/>`;
+  });
+  const nodos = ORDEN.map((c, i) => {
+    const [x, y] = punto(i, frac(c));
+    const r = 4 + 5 * inten(c) + (dominantes.includes(c) ? 1.5 : 0);
+    const halo = inten(c) > 0.3
+      ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r + 6).toFixed(1)}" fill="hsl(${HEX_HUES[c]} 90% 55%)" opacity="${(0.12 + 0.25 * inten(c)).toFixed(2)}"/>` : "";
+    return `${halo}<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${vivo(c)}" stroke="#fff" stroke-width="2"/>`;
+  }).join("");
+  const etiquetas = ORDEN.map((c, i) => {
+    const [x, y] = punto(i, 1.2);
+    const ancla = Math.abs(x - cx) < 5 ? "middle" : x > cx ? "start" : "end";
+    const xx = (x + (ancla === "start" ? -12 : ancla === "end" ? 12 : 0)).toFixed(1);
+    return `<text x="${xx}" y="${(y - 4).toFixed(1)}" text-anchor="middle" class="hx-label${dominantes.includes(c) ? " hx-label-dom" : ""}" fill="${tinta(c)}">${c} · ${CATEGORY_NAMES[c]}</text><text x="${xx}" y="${(y + 12).toFixed(1)}" text-anchor="middle" class="hx-score" fill="${tinta(c)}">${puntajes[c]} pts</text>`;
+  }).join("");
+  const resumen = ORDEN.map((c) => `${CATEGORY_NAMES[c]}: ${puntajes[c]}`).join(", ");
+
+  return (
+    <figure className="hexagon-chart">
+      <svg viewBox="0 0 400 390" role="img" aria-label={`Hexágono de Holland con tus puntajes. ${resumen}`}
+        dangerouslySetInnerHTML={{ __html: `<defs>${defs}</defs>${anillos}${ejes}${sectores}${nodos}${etiquetas}` }} />
+      <figcaption>Tu hexágono de Holland: cuanto más lejos del centro y más intenso el color, mayor tu puntaje en esa área. Las áreas vecinas se parecen; las opuestas (R–S, I–E, A–C) suelen ir poco juntas.</figcaption>
+    </figure>
+  );
+}

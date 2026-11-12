@@ -94,7 +94,7 @@ export function useAuth() {
 export function nombreVisible(user: User | null, profile: Profile | null) {
   return (
     profile?.display_name ||
-    (user?.user_metadata?.full_name as string | undefined) ||
+    (user?.user_metadata?.["full_name"] as string | undefined) ||
     user?.email?.split("@")[0] ||
     "Mi cuenta"
   );
