@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CarrerasRouteImport } from './routes/carreras'
 import { Route as LifeHacksRouteImport } from './routes/life-hacks'
+import { Route as TestRouteImport } from './routes/test'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +29,44 @@ const LifeHacksRoute = LifeHacksRouteImport.update({
   path: '/life-hacks',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TestRoute = TestRouteImport.update({
+  id: '/test',
+  path: '/test',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/carreras': typeof CarrerasRoute
   '/life-hacks': typeof LifeHacksRoute
+  '/test': typeof TestRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/carreras': typeof CarrerasRoute
   '/life-hacks': typeof LifeHacksRoute
+  '/test': typeof TestRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/carreras': typeof CarrerasRoute
   '/life-hacks': typeof LifeHacksRoute
+  '/test': typeof TestRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/carreras' | '/life-hacks'
+  fullPaths: '/' | '/carreras' | '/life-hacks' | '/test'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/carreras' | '/life-hacks'
-  id: '__root__' | '/' | '/carreras' | '/life-hacks'
+  to: '/' | '/carreras' | '/life-hacks' | '/test'
+  id: '__root__' | '/' | '/carreras' | '/life-hacks' | '/test'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CarrerasRoute: typeof CarrerasRoute
   LifeHacksRoute: typeof LifeHacksRoute
+  TestRoute: typeof TestRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +92,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LifeHacksRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/test': {
+      id: '/test'
+      path: '/test'
+      fullPath: '/test'
+      preLoaderRoute: typeof TestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +106,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CarrerasRoute: CarrerasRoute,
   LifeHacksRoute: LifeHacksRoute,
+  TestRoute: TestRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
