@@ -10,11 +10,17 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CarrerasRouteImport } from './routes/carreras'
 import { Route as LifeHacksRouteImport } from './routes/life-hacks'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarrerasRoute = CarrerasRouteImport.update({
+  id: '/carreras',
+  path: '/carreras',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LifeHacksRoute = LifeHacksRouteImport.update({
@@ -25,27 +31,31 @@ const LifeHacksRoute = LifeHacksRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/carreras': typeof CarrerasRoute
   '/life-hacks': typeof LifeHacksRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/carreras': typeof CarrerasRoute
   '/life-hacks': typeof LifeHacksRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/carreras': typeof CarrerasRoute
   '/life-hacks': typeof LifeHacksRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/life-hacks'
+  fullPaths: '/' | '/carreras' | '/life-hacks'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/life-hacks'
-  id: '__root__' | '/' | '/life-hacks'
+  to: '/' | '/carreras' | '/life-hacks'
+  id: '__root__' | '/' | '/carreras' | '/life-hacks'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CarrerasRoute: typeof CarrerasRoute
   LifeHacksRoute: typeof LifeHacksRoute
 }
 
@@ -56,6 +66,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/carreras': {
+      id: '/carreras'
+      path: '/carreras'
+      fullPath: '/carreras'
+      preLoaderRoute: typeof CarrerasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/life-hacks': {
@@ -70,6 +87,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CarrerasRoute: CarrerasRoute,
   LifeHacksRoute: LifeHacksRoute,
 }
 export const routeTree = rootRouteImport
