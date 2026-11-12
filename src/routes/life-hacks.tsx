@@ -36,7 +36,7 @@ function LifeHacks() {
 
   const elegir = (id: string) => {
     setActive(id);
-    navigate({ to: "/life-hacks", hash: id === "todos" ? undefined : id, replace: true, resetScroll: false });
+    navigate({ to: "/life-hacks", hash: id === "todos" ? "" : id, replace: true, resetScroll: false });
   };
 
   const tabs = [{ id: "todos", label: "Todos" }, ...LIFE_HACKS.categories.map((c) => ({ id: c.id, label: c.tab || c.title }))];

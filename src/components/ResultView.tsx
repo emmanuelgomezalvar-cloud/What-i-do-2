@@ -8,7 +8,7 @@ import { Hexagon } from "@/components/Hexagon";
 import { useAuth } from "@/hooks/use-auth";
 import { useFavorites } from "@/hooks/use-favorites";
 
-function CareerItem({ nombre, pct }: { nombre: string; pct?: number }) {
+function CareerItem({ nombre, pct }: { nombre: string; pct?: number | undefined }) {
   const [open, setOpen] = useState(false);
   const { user, openLogin } = useAuth();
   const { isFavorite, toggle } = useFavorites();

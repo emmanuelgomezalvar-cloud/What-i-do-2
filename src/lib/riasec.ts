@@ -93,7 +93,7 @@ export function calcularPuntajes(a: Answers, h: Holland): Scores {
   for (const [n, pesos] of Object.entries(h.questions)) {
     const resp = a[n];
     if (typeof resp !== "string" || !(resp in esc)) continue;
-    for (const [c, w] of Object.entries(pesos)) s[c as Cat] += esc[resp] * w;
+    for (const [c, w] of Object.entries(pesos)) s[c as Cat] += esc[resp]! * w;
   }
   for (const [n, ops] of Object.entries(h.checkboxOptions)) {
     ops.forEach((pesos, i) => {
@@ -152,7 +152,7 @@ export function gruposEmpate(s: Scores, margen = MARGEN_EMPATE): Cat[][] {
   const grupos: Cat[][] = [];
   for (const c of ordenadas) {
     const g = grupos[grupos.length - 1];
-    if (g && s[g[0]] - s[c] <= margen) g.push(c);
+    if (g && s[g[0]!] - s[c] <= margen) g.push(c);
     else grupos.push([c]);
   }
   return grupos;
@@ -210,18 +210,18 @@ export const similitudHexagono = (a: Cat, b: Cat) => 3 - distanciaHexagono(a, b)
 
 export function consistencia(codigo: Cat[]): { valor: number | null; nivel: string } {
   if (codigo.length < 2) return { nivel: "No aplica (perfil de una sola categoría)", valor: null };
-  const sim = similitudHexagono(codigo[0], codigo[1]);
+  const sim = similitudHexagono(codigo[0]!, codigo[1]!);
   const niveles: Record<number, string> = {
     2: "Alta (tus 2 intereses principales son categorías vecinas: un perfil coherente y típico)",
     1: "Moderada (tus 2 intereses principales son categorías alternas en el hexágono)",
     0: "Baja (tus 2 intereses principales son categorías opuestas: un perfil menos común, pero igual de válido)",
   };
-  return { valor: sim, nivel: niveles[sim] };
+  return { valor: sim, nivel: niveles[sim]! };
 }
 
 export function diferenciacion(s: Scores, h: Holland) {
   const v = Object.values(puntajes100(s, h)).sort((a, b) => b - a);
-  const valor = round1(v[0] - (v[1] + v[3]) / 2);
+  const valor = round1(v[0]! - (v[1]! + v[3]!) / 2);
   const nivel =
     valor >= 25
       ? "Muy diferenciado (tus intereses están muy definidos y concentrados en pocas áreas)"
@@ -251,7 +251,7 @@ export function perfilSaturado(s: Scores, estilo?: EstiloRespuesta): boolean {
 export function indiceC(codigoUsuario: Cat[], codigoCarrera: string): number {
   let t = 0;
   const n = Math.min(codigoUsuario.length, codigoCarrera.length, 3);
-  for (let i = 0; i < n; i++) t += PESOS_POSICION[i] * similitudHexagono(codigoUsuario[i], codigoCarrera[i] as Cat);
+  for (let i = 0; i < n; i++) t += PESOS_POSICION[i]! * similitudHexagono(codigoUsuario[i]!, codigoCarrera[i] as Cat);
   return t;
 }
 
@@ -274,7 +274,7 @@ export function rankingCarreras(s: Scores, h: Holland, margen = MARGEN_EMPATE): 
     const vals = ordenes.map((o) => indiceC(o, c.code));
     const cProm = (vals.reduce((a, b) => a + b, 0) / vals.length + Math.max(...vals)) / 2;
     const c100 = (100 * cProm) / maxC;
-    const ajuste = [0, 1, 2].reduce((t, i) => t + PESOS_POSICION[i] * p100[c.code[i] as Cat], 0) / 6;
+    const ajuste = [0, 1, 2].reduce((t, i) => t + PESOS_POSICION[i]! * p100[c.code[i] as Cat], 0) / 6;
     const compat = PESO_INDICE_C * c100 + (1 - PESO_INDICE_C) * ajuste;
     return {
       nombre: c.name,
@@ -322,8 +322,9 @@ export function sugerirCarrerasPorNivel(
   let bloques: [string, FilaCarrera[]][];
 
   // Perfil dividido: 2 intereses principales opuestos en el hexágono (R-S, I-E, A-C).
-  if (codigo.length >= 2 && similitudHexagono(codigo[0], codigo[1]) === 0) {
-    const [a, b] = codigo;
+  if (codigo.length >= 2 && similitudHexagono(codigo[0]!, codigo[1]!) === 0) {
+    const a = codigo[0]!;
+    const b = codigo[1]!;
     const na = h.meta.categorias[a] ?? a;
     const nb = h.meta.categorias[b] ?? b;
     const porGrupo = Math.max(1, Math.floor(n / 3));

@@ -48,7 +48,7 @@ const top = () => window.scrollTo({ top: 0, left: 0, behavior: "instant" as Scro
 
 function TestPage() {
   const pages = useMemo(() => {
-    const out: { section?: string; questions: Pregunta[] }[] = [];
+    const out: { section: string | undefined; questions: Pregunta[] }[] = [];
     for (const q of PREGUNTAS) {
       const last = out[out.length - 1];
       if (last && last.section === q.section) last.questions.push(q);
@@ -106,7 +106,7 @@ function TestPage() {
     const next = page + dir;
     if (next < 0) return;
     if (dir === 1) {
-      const faltan = pages[page].questions.filter((q) => !preguntaRespondida(q, answers)).map((q) => q.n);
+      const faltan = pages[page]!.questions.filter((q) => !preguntaRespondida(q, answers)).map((q) => q.n);
       if (faltan.length) {
         setPendientes(new Set(faltan));
         alert(page === pages.length - 1 ? "Llena todos los campos para completar tu test." : "Completa todos los campos para avanzar en el test.");
@@ -149,7 +149,7 @@ function TestPage() {
   }
 
   const total = pages.length;
-  const actual = pages[page];
+  const actual = pages[page]!;
   return (
     <div id="testScreen">
       <div className="wrap">

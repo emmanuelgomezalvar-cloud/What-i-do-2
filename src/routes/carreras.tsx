@@ -7,7 +7,7 @@ const TITLE = "Carreras universitarias en Antioquia por universidad | What I Do?
 const DESC = "Consulta qué universidades de Antioquia ofrecen cada carrera, públicas y privadas, con sus programas y enlaces oficiales.";
 
 export const Route = createFileRoute("/carreras")({
-  validateSearch: (s: Record<string, unknown>): { q?: string } => (typeof s.q === "string" && s.q ? { q: s.q } : {}),
+  validateSearch: (s: Record<string, unknown>): { q?: string } => (typeof s["q"] === "string" && s["q"] ? { q: s["q"] } : {}),
   head: () => ({
     meta: [
       { title: TITLE },
@@ -94,7 +94,7 @@ function Careers() {
                 {u.nota && <p className="uni-note">{u.nota}</p>}
                 <ul className="careers-grid">
                   {filas.map((f) => {
-                    const igual = f.programas.length === 1 && normalizar(f.programas[0]) === normalizar(f.carrera);
+                    const igual = f.programas.length === 1 && normalizar(f.programas[0] ?? "") === normalizar(f.carrera);
                     const resto = f.programas.length - MAX_PROG;
                     return (
                       <li className="career-chip" key={f.carrera}>

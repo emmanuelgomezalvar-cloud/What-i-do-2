@@ -7,7 +7,7 @@ const ORDEN: Cat[] = ["R", "I", "A", "S", "E", "C"];
 /** Hexágono de Holland (mismo dibujo que el sitio original). */
 export function Hexagon({ puntajes, codigo }: { puntajes: Scores; codigo: string }) {
   const MAX = 34, cx = 200, cy = 190, radio = 120;
-  const punto = (i: number, f: number) => {
+  const punto = (i: number, f: number): [number, number] => {
     const ang = -Math.PI / 2 + (i * Math.PI) / 3;
     return [cx + Math.cos(ang) * radio * f, cy + Math.sin(ang) * radio * f];
   };
@@ -24,7 +24,7 @@ export function Hexagon({ puntajes, codigo }: { puntajes: Scores; codigo: string
     `<line x1="${cx}" y1="${cy}" x2="${punto(i, 1)[0].toFixed(1)}" y2="${punto(i, 1)[1].toFixed(1)}" class="hx-axis"/>`).join("");
   let defs = "", sectores = "";
   ORDEN.forEach((c, i) => {
-    const d = ORDEN[(i + 1) % 6];
+    const d = ORDEN[(i + 1) % 6]!;
     const p1 = punto(i, frac(c)), p2 = punto((i + 1) % 6, frac(d));
     const media = (inten(c) + inten(d)) / 2;
     defs += `<linearGradient id="hxg${i}" gradientUnits="userSpaceOnUse" x1="${p1[0].toFixed(1)}" y1="${p1[1].toFixed(1)}" x2="${p2[0].toFixed(1)}" y2="${p2[1].toFixed(1)}"><stop offset="0" stop-color="hsl(${HEX_HUES[c]} 90% ${Math.round(70 - 22 * inten(c))}%)"/><stop offset="1" stop-color="hsl(${HEX_HUES[d]} 90% ${Math.round(70 - 22 * inten(d))}%)"/></linearGradient>`;
