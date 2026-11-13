@@ -60,7 +60,7 @@ function Careers() {
         <input type="search" className="careers-search" placeholder="Buscar universidad o carrera…"
           aria-label="Buscar universidad o carrera" value={busqueda} onChange={(e) => setBusqueda(e.target.value)} />
         <div className="careers-filters" role="group" aria-label="Tipo de universidad">
-          {[["todas", "Todas"], ["Pública", "Públicas"], ["Privada", "Privadas"]].map(([f, label]) => (
+          {([["todas", "Todas"], ["Pública", "Públicas"], ["Privada", "Privadas"]] as const).map(([f, label]) => (
             <button key={f} type="button" className={`careers-filter${filtro === f ? " active" : ""}`} onClick={() => setFiltro(f)}>
               {label}
             </button>
