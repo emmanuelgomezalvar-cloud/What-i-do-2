@@ -222,6 +222,8 @@ function TestPage() {
   );
 }
 
+const guardando = new Set<string>();
+
 /** Guarda el resultado en la cuenta (una sola vez por test) o invita a iniciar sesión. */
 function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<typeof calcularResultado>, { completo: true }> }) {
   const { user, ready, openLogin } = useAuth();
@@ -229,26 +231,28 @@ function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<
   const [state, setState] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const id = huella(answers);
 
+  const uid = user?.id;
   useEffect(() => {
-    if (!user) { setState("idle"); return; }
-    if (sessionStorage.getItem(SAVED_KEY) === `${user.id}:${id}`) { setState("saved"); return; }
-    let cancel = false;
+    if (!uid) { setState("idle"); return; }
+    const clave = `${uid}:${id}`;
+    if (sessionStorage.getItem(SAVED_KEY) === clave) { setState("saved"); return; }
+    if (guardando.has(clave)) return; // ya se está guardando (evita duplicados)
+    guardando.add(clave);
     setState("saving");
     supabase.from("test_results").insert({
-      user_id: user.id,
+      user_id: uid,
       codigo: res.codigo,
       puntajes: res.puntajes as unknown as Json,
       resultado: res as unknown as Json,
       answers: answers as unknown as Json,
     }).then(({ error }) => {
-      if (cancel) return;
+      guardando.delete(clave);
       if (error) { setState("error"); return; }
-      sessionStorage.setItem(SAVED_KEY, `${user.id}:${id}`);
-      qc.invalidateQueries({ queryKey: ["results", user.id] });
+      sessionStorage.setItem(SAVED_KEY, clave);
+      qc.invalidateQueries({ queryKey: ["results", uid] });
       setState("saved");
     });
-    return () => { cancel = true; };
-  }, [user, id]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [uid, id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!ready) return null;
   if (!user) {
