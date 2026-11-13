@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import logoAsset from "@/assets/logo.svg.asset.json";
+import logoUrl from "@/assets/logo.svg";
 import { LIFE_HACKS, lhTint } from "@/lib/site";
 import { useAuth } from "@/hooks/use-auth";
 
@@ -45,7 +45,7 @@ function Home() {
             <p className="hero-free"><span aria-hidden="true">🕒</span> 72 preguntas, es gratis y toma unos 15 minutos</p>
           </div>
           <div className="hero-art">
-            <img className="hero-logo" src={logoAsset.url} width="300" height="300" alt="" />
+            <img className="hero-logo" src={logoUrl} width="300" height="300" alt="" />
             <aside className="hero-chip">
               <strong>¿Qué incluye el test?</strong>
               <p>Evaluación de intereses según el modelo Holland (RIASEC), sugerencias de carreras y un perfil de 3 letras personalizado.</p>
