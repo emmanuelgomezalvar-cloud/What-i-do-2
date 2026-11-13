@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useQueryClient } from "@tanstack/react-query";
-import welcomeLogo from "@/assets/welcome-logo.svg.asset.json";
+import welcomeLogoUrl from "@/assets/welcome-logo.svg";
 import { calcularResultado, preguntaRespondida, type Answers, type Pregunta } from "@/lib/riasec";
 import { HOLLAND, PREGUNTAS } from "@/lib/site";
 import { ResultView } from "@/components/ResultView";
@@ -130,7 +130,7 @@ function TestPage() {
   if (stage === "welcome") {
     return (
       <div id="welcome">
-        <img className="welcome-logo" src={welcomeLogo.url} width="260" height="242" alt="" />
+        <img className="welcome-logo" src={welcomeLogoUrl} width="260" height="242" alt="" />
         <h1 className="welcome-title">Antes de empezar</h1>
         <p className="welcome-sub">Descubre tus aptitudes, intereses y proyección laboral con este test vocacional de 72 preguntas.</p>
         <div className="welcome-card">
