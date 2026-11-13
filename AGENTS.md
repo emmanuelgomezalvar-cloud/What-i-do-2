@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The site's visual design lives in `src/site.css` (ported from the original static site); Tailwind loads without preflight so that design is not reset. Add new styles there, reusing its CSS variables.
+- Test scoring lives in `src/lib/riasec.ts` (port of the original `riasec.py` v2) with rules covered by `src/lib/riasec.test.ts`; change both together.
+- Content data (questions, Holland weights, universities, life hacks) is bundled JSON in `src/data/`; edit the JSON, not the components.
+- User data (profiles, test_results, favorite_careers) is read/written from the browser client under owner-only RLS; avatars go to the private `avatars` bucket under `<user_id>/` and are stored in `profiles.avatar_url` as `storage:<path>` (shown via signed URLs) or a plain Google photo URL.
+- Sign-in is Google only (Lovable managed); the login modal returns to the current public page, and `/cuenta` sits under `_authenticated` (redirects to `/auth`).
