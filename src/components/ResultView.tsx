@@ -9,11 +9,11 @@ import { useAuth } from "@/hooks/use-auth";
 import { useFavorites } from "@/hooks/use-favorites";
 
 function CareerItem({ nombre, pct }: { nombre: string; pct?: number | undefined }) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(true);
   const { user, openLogin } = useAuth();
   const { isFavorite, toggle } = useFavorites();
   const fav = !!user && isFavorite(nombre);
-  const lista = open ? universidadesDeCarrera(nombre) : [];
+  const lista = open ? universidadesDeCarrera(nombre).filter((item) => item.enlaces.length > 0) : [];
   return (
     <li>
       <span className="rc-name">{nombre}</span>
@@ -30,16 +30,19 @@ function CareerItem({ nombre, pct }: { nombre: string; pct?: number | undefined 
         <div className="rc-uni-panel">
           {lista.length ? (
             <ul className="rc-uni-list">
-              {lista.map(({ u, programas }) => (
+              {lista.map(({ u, enlaces }) => (
                 <li key={u.id}>
-                  {u.web ? <a href={u.web} target="_blank" rel="noopener noreferrer">{u.nombre}</a> : u.nombre}
+                  <strong>{u.nombre}</strong>
                   {u.sigla && <> <small>({u.sigla})</small></>}
-                  {programas.length > 0 && <span className="rc-uni-prog">{programas.join(" · ")}</span>}
+                  {enlaces.map((e) => <span className="rc-uni-prog" key={e.url + e.programa}>
+                    <a href={e.url} target="_blank" rel="noopener noreferrer">{e.programa} — {e.tipo === "oferta" ? "Ver oferta oficial" : "Ver programa oficial"} ↗</a>
+                    <small> · Verificado el {e.verificado_el}</small>
+                  </span>)}
                 </li>
               ))}
             </ul>
           ) : (
-            <p className="rc-uni-empty">Por ahora no tenemos universidades de Antioquia registradas con esta carrera.</p>
+            <p className="rc-uni-empty">Aún no tenemos un enlace oficial verificado para esta carrera en Antioquia. No significa que no se ofrezca.</p>
           )}
         </div>
       )}
@@ -60,6 +63,7 @@ export function ResultView({ res }: { res: ResultadoCompleto }) {
       <Hexagon puntajes={res.puntajes} codigo={res.codigo} />
       <p><strong>Consistencia de tu perfil:</strong> {res.consistencia.nivel}</p>
       <p><strong>Diferenciación de tus intereses:</strong> {res.diferenciacion.nivel}</p>
+      <p>Las universidades que aparecen debajo de cada carrera tienen un programa contrastado con su página oficial. Esta lista es parcial: confirma la sede y las admisiones antes de inscribirte.</p>
       {res.carreras_por_nivel.map((nivel) => {
         const pct = Object.fromEntries((nivel.detalle || []).map((d) => [d.nombre, d.compatibilidad]));
         return (

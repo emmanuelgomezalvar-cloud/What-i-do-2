@@ -75,7 +75,7 @@ function ProfileCard() {
         <form className="account-form" onSubmit={(e) => { e.preventDefault(); if (draft.trim()) save.mutate({ display_name: draft.trim().slice(0, 80) }); }}>
           <label className="sr-only" htmlFor="displayName">Tu nombre</label>
           <input id="displayName" type="text" value={draft} maxLength={80} onChange={(e) => setDraft(e.target.value)} />
-          <button className="btn-solid" type="submit" disabled={save.isPending}>Guardar nombre</button>
+          <button className="btn-solid" type="submit" disabled={save.isPending || !draft.trim() || draft.trim() === name}>Guardar nombre</button>
           <button className="btn-soft" type="button" onClick={() => fileRef.current?.click()}>Cambiar foto</button>
           <input ref={fileRef} type="file" accept="image/*" hidden onChange={onFile} />
         </form>
@@ -89,7 +89,7 @@ function Results() {
   const { user } = useAuth();
   const qc = useQueryClient();
   const [open, setOpen] = useState<string | null>(null);
-  const { data = [], isLoading } = useQuery({
+  const { data = [], isLoading, isError, refetch } = useQuery({
     queryKey: ["results", user?.id],
     enabled: !!user,
     queryFn: async () => {
@@ -109,7 +109,7 @@ function Results() {
   return (
     <section className="account-section" id="resultados">
       <h2>Mis resultados</h2>
-      {isLoading ? (
+      {isError ? <p role="alert">No pudimos cargar tus resultados. <button className="btn-soft" onClick={() => refetch()}>Reintentar</button></p> : isLoading ? (
         <p className="account-empty">Cargando…</p>
       ) : data.length === 0 ? (
         <p className="account-empty">Aún no tienes resultados guardados. <Link to="/test" className="sec-link">Hacer el test →</Link></p>
@@ -130,7 +130,7 @@ function Results() {
                   <button className="btn-soft" type="button" aria-expanded={open === r.id} onClick={() => setOpen(open === r.id ? null : r.id)}>
                     {open === r.id ? "Ocultar" : "Ver detalle"}
                   </button>
-                  <button className="btn-danger" type="button" onClick={() => confirm("¿Borrar este resultado?") && remove.mutate(r.id)}>Borrar</button>
+                  <button className="btn-danger" type="button" disabled={remove.isPending} onClick={() => confirm("¿Borrar este resultado?") && remove.mutate(r.id)}>Borrar</button>
                 </div>
                 {open === r.id && <div className="history-detail"><ResultView res={res} /></div>}
               </li>
@@ -138,12 +138,13 @@ function Results() {
           })}
         </ul>
       )}
+      {remove.isError && <p role="alert">No pudimos borrar el resultado. Inténtalo de nuevo.</p>}
     </section>
   );
 }
 
 function Favorites() {
-  const { favorites, toggle } = useFavorites();
+  const { favorites, toggle, pending, error } = useFavorites();
   return (
     <section className="account-section" id="favoritas">
       <h2>Carreras favoritas</h2>
@@ -156,12 +157,13 @@ function Favorites() {
               <strong>{f.career}</strong>
               <span className="fav-actions">
                 <Link to="/carreras" search={{ q: f.career }}>Dónde estudiarla →</Link>
-                <button className="btn-danger" type="button" onClick={() => toggle(f.career)}>Quitar</button>
+                <button className="btn-danger" type="button" disabled={pending} onClick={() => toggle(f.career)}>Quitar</button>
               </span>
             </li>
           ))}
         </ul>
       )}
+      {error && <p role="alert">No pudimos actualizar tus favoritas. Inténtalo de nuevo.</p>}
     </section>
   );
 }

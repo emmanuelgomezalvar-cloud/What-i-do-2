@@ -5,6 +5,7 @@ import type { Session, User } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 import { Modal } from "@/components/Modal";
 import { AFTER_LOGIN_KEY, LoginCard } from "@/components/LoginCard";
+import { flushTestProgress } from "@/hooks/use-test-progress";
 
 export interface Profile { id: string; display_name: string | null; avatar_url: string | null }
 
@@ -63,6 +64,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   });
 
   const signOut = useCallback(async () => {
+    try { await flushTestProgress(); } catch { alert("No pudimos guardar tu progreso. Vuelve al test y reintenta antes de cerrar sesión."); return; }
     await queryClient.cancelQueries();
     queryClient.clear();
     await supabase.auth.signOut();

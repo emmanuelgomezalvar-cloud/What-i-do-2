@@ -1,7 +1,7 @@
 {
   "meta": {
     "generado": "2026-11-02",
-    "nota": "Oferta en Medellín y su área metropolitana recopilada y verificada de los sitios oficiales y fuentes públicas institucionales de cada universidad (noviembre 2026). Puede cambiar: confirma siempre en la página de la universidad.",
+    "nota": "Catálogo orientativo de Medellín y su área metropolitana. Los enlaces de programas con fecha de verificación se contrastaron con fuentes oficiales; las demás correspondencias del catálogo están pendientes de revisión. La oferta y las admisiones pueden cambiar.",
     "alcance": "Medellín y área metropolitana"
   },
   "universidades": [
@@ -1060,12 +1060,30 @@
           "programas": [
             "Administración de Empresas",
             "Ingeniería Administrativa"
+          ],
+          "enlaces": [
+            {
+              "programa": "Administración de Empresas",
+              "url": "https://portal.upb.edu.co/pregrados",
+              "fuente": "https://portal.upb.edu.co/pregrados",
+              "verificado_el": "2026-12-17",
+              "tipo": "oferta"
+            }
           ]
         },
         {
           "carrera": "Administración de empresas",
           "programas": [
             "Administración de empresas"
+          ],
+          "enlaces": [
+            {
+              "programa": "Administración de empresas",
+              "url": "https://portal.upb.edu.co/pregrados",
+              "fuente": "https://portal.upb.edu.co/pregrados",
+              "verificado_el": "2026-12-17",
+              "tipo": "oferta"
+            }
           ]
         },
         {
@@ -1079,12 +1097,30 @@
           "carrera": "Arquitectura (diseño)",
           "programas": [
             "Arquitectura"
+          ],
+          "enlaces": [
+            {
+              "programa": "Arquitectura",
+              "url": "https://upb.edu.co/pregrados/arquitectura-medellin",
+              "fuente": "https://upb.edu.co/pregrados/arquitectura-medellin",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
           "carrera": "Arquitectura (obra y construcción)",
           "programas": [
             "Arquitectura"
+          ],
+          "enlaces": [
+            {
+              "programa": "Arquitectura",
+              "url": "https://upb.edu.co/pregrados/arquitectura-medellin",
+              "fuente": "https://upb.edu.co/pregrados/arquitectura-medellin",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1121,6 +1157,15 @@
           "carrera": "Derecho",
           "programas": [
             "Derecho"
+          ],
+          "enlaces": [
+            {
+              "programa": "Derecho",
+              "url": "https://upb.edu.co/pregrados/derecho-medellin",
+              "fuente": "https://upb.edu.co/pregrados/derecho-medellin",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1219,6 +1264,15 @@
           "carrera": "Medicina",
           "programas": [
             "Medicina"
+          ],
+          "enlaces": [
+            {
+              "programa": "Medicina",
+              "url": "https://upb.edu.co/pregrados/medicina-medellin",
+              "fuente": "https://upb.edu.co/pregrados/medicina-medellin",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1278,6 +1332,15 @@
           "carrera": "Biología",
           "programas": [
             "Biología"
+          ],
+          "enlaces": [
+            {
+              "programa": "Biología",
+              "url": "https://www.eafit.edu.co/aspirantes/que-estudiar/Paginas/que-estudiar-en-eafit.aspx",
+              "fuente": "https://www.eafit.edu.co/aspirantes/que-estudiar/Paginas/que-estudiar-en-eafit.aspx",
+              "verificado_el": "2026-12-17",
+              "tipo": "oferta"
+            }
           ]
         },
         {
@@ -1320,6 +1383,15 @@
           "carrera": "Economía",
           "programas": [
             "Economía"
+          ],
+          "enlaces": [
+            {
+              "programa": "Economía",
+              "url": "https://www.eafit.edu.co/pregrado-economia",
+              "fuente": "https://www.eafit.edu.co/pregrado-economia",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1338,6 +1410,15 @@
           "carrera": "Ingeniería agronómica",
           "programas": [
             "Ingeniería Agronómica"
+          ],
+          "enlaces": [
+            {
+              "programa": "Ingeniería Agronómica",
+              "url": "https://www.eafit.edu.co/aspirantes/que-estudiar/Paginas/que-estudiar-en-eafit.aspx",
+              "fuente": "https://www.eafit.edu.co/aspirantes/que-estudiar/Paginas/que-estudiar-en-eafit.aspx",
+              "verificado_el": "2026-12-17",
+              "tipo": "oferta"
+            }
           ]
         },
         {
@@ -1350,12 +1431,30 @@
           "carrera": "Ingeniería en sistemas / informática",
           "programas": [
             "Ingeniería de Sistemas"
+          ],
+          "enlaces": [
+            {
+              "programa": "Ingeniería de Sistemas",
+              "url": "https://www.eafit.edu.co/pregrados/escuela-ciencias-aplicadas-ingenieria/ingenieria-sistemas",
+              "fuente": "https://www.eafit.edu.co/pregrados/escuela-ciencias-aplicadas-ingenieria/ingenieria-sistemas",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
           "carrera": "Ingeniería industrial",
           "programas": [
             "Ingeniería industrial"
+          ],
+          "enlaces": [
+            {
+              "programa": "Ingeniería industrial",
+              "url": "https://www.eafit.edu.co/plan-de-estudio/ingenieria-industrial",
+              "fuente": "https://www.eafit.edu.co/plan-de-estudio/ingenieria-industrial",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1368,6 +1467,15 @@
           "carrera": "Ingeniería química",
           "programas": [
             "Ingeniería química"
+          ],
+          "enlaces": [
+            {
+              "programa": "Ingeniería química",
+              "url": "https://www.eafit.edu.co/aspirantes/que-estudiar/Paginas/que-estudiar-en-eafit.aspx",
+              "fuente": "https://www.eafit.edu.co/aspirantes/que-estudiar/Paginas/que-estudiar-en-eafit.aspx",
+              "verificado_el": "2026-12-17",
+              "tipo": "oferta"
+            }
           ]
         },
         {
@@ -1386,6 +1494,15 @@
           "carrera": "Música",
           "programas": [
             "Música"
+          ],
+          "enlaces": [
+            {
+              "programa": "Música",
+              "url": "https://www.eafit.edu.co/en/pregrados/escuela-artes-humanidades/musica",
+              "fuente": "https://www.eafit.edu.co/en/pregrados/escuela-artes-humanidades/musica",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1398,6 +1515,15 @@
           "carrera": "Psicología",
           "programas": [
             "Psicología"
+          ],
+          "enlaces": [
+            {
+              "programa": "Psicología",
+              "url": "https://www.eafit.edu.co/pregrado-psicologia",
+              "fuente": "https://www.eafit.edu.co/pregrado-psicologia",
+              "verificado_el": "2026-12-17",
+              "tipo": "programa"
+            }
           ]
         }
       ],

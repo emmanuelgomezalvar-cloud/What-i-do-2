@@ -32,5 +32,5 @@ export function useFavorites() {
   });
 
   const names = new Set(favorites.map((f) => f.career));
-  return { favorites, isFavorite: (c: string) => names.has(c), toggle: (c: string) => toggle.mutate(c), pending: toggle.isPending };
+  return { favorites, isFavorite: (c: string) => names.has(c), toggle: (c: string) => toggle.mutate(c), pending: toggle.isPending, error: toggle.isError };
 }

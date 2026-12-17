@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { useEffect, useMemo, useState } from "react";
+import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { useQueryClient } from "@tanstack/react-query";
 import welcomeLogoUrl from "@/assets/welcome-logo.svg";
 import { calcularResultado, preguntaRespondida, type Answers, type Pregunta } from "@/lib/riasec";
@@ -8,6 +8,9 @@ import { ResultView } from "@/components/ResultView";
 import { useAuth } from "@/hooks/use-auth";
 import { supabase } from "@/integrations/supabase/client";
 import type { Json } from "@/integrations/supabase/types";
+import { clearTestProgress, flushTestProgress, useTestProgress } from "@/hooks/use-test-progress";
+import { shouldWarnGuest } from "@/lib/test-progress";
+import { Modal } from "@/components/Modal";
 
 const TITLE = "Test vocacional RIASEC online, 72 preguntas | What I Do?";
 const DESC = "Haz gratis el test vocacional de 72 preguntas basado en el modelo Holland (RIASEC) y conoce las carreras que mejor van contigo.";
@@ -28,7 +31,6 @@ export const Route = createFileRoute("/test")({
   component: TestPage,
 });
 
-const PROGRESS_KEY = "whatido_progress_v1";
 const SAVED_KEY = "whatido_saved_v1";
 const RADIO_OPTS: [string, string, string][] = [
   ["ta", "Totalmente de acuerdo", "✔ Totalmente de acuerdo ✔"],
@@ -57,40 +59,29 @@ function TestPage() {
     return out;
   }, []);
 
-  const [stage, setStage] = useState<"welcome" | "test" | "result">("welcome");
-  const [answers, setAnswers] = useState<Answers>({});
-  const [page, setPage] = useState(0);
+  const { user, ready } = useAuth();
+  const { stage, setStage, answers, setAnswers, page, setPage, setLastQuestion, loaded, status, retry } = useTestProgress(user?.id, ready, pages.length);
   const [pendientes, setPendientes] = useState<Set<number>>(new Set());
-  const loaded = useRef(false);
-
-  // Recupera el avance (también al volver de iniciar sesión con Google)
-  useEffect(() => {
-    try {
-      const raw = sessionStorage.getItem(PROGRESS_KEY);
-      if (raw) {
-        const p = JSON.parse(raw);
-        setAnswers(p.answers || {});
-        if (Number.isInteger(p.current_page) && p.current_page >= 0 && p.current_page < pages.length) setPage(p.current_page);
-        if (p.finished) setStage("result");
-      }
-    } catch { /* sin avance guardado */ }
-    loaded.current = true;
-  }, [pages.length]);
-
-  useEffect(() => {
-    if (!loaded.current) return;
-    try {
-      sessionStorage.setItem(PROGRESS_KEY, JSON.stringify({ answers, current_page: page, finished: stage === "result" }));
-    } catch { /* almacenamiento no disponible */ }
-  }, [answers, page, stage]);
+  const warn = loaded && shouldWarnGuest(user?.id, stage, answers);
+  const blocker = useBlocker({
+    shouldBlockFn: async ({ current, next }) => {
+      if (current.pathname === next.pathname) return false;
+      if (user && stage === "test") { try { await flushTestProgress(); } catch { return true; } }
+      return warn;
+    },
+    enableBeforeUnload: warn || (!!user && stage === "test" && status !== "Progreso guardado en tu cuenta."),
+    withResolver: true,
+  });
 
   const res = useMemo(() => (stage === "result" ? calcularResultado(answers, PREGUNTAS, HOLLAND) : null), [stage, answers]);
 
   function setRadio(n: number, v: string) {
+    setLastQuestion(n);
     setAnswers((a) => ({ ...a, [String(n)]: v }));
     setPendientes((p) => { const s = new Set(p); s.delete(n); return s; });
   }
   function setCheck(q: Pregunta, i: number, val: boolean) {
+    setLastQuestion(q.n);
     const total = q.opts?.length ?? 0;
     const esNinguna = i === total - 1;
     setAnswers((a) => {
@@ -118,14 +109,18 @@ function TestPage() {
     top();
   }
 
-  function restart() {
+  async function restart() {
+    if (user) { try { await clearTestProgress(user.id); } catch { return; } }
     setAnswers({});
     setPage(0);
     setPendientes(new Set());
     setStage("welcome");
-    try { sessionStorage.removeItem(PROGRESS_KEY); } catch { /* nada */ }
+    setLastQuestion(null);
+    try { sessionStorage.removeItem("whatido_progress_v1"); sessionStorage.removeItem(SAVED_KEY); } catch { /* nada */ }
     top();
   }
+
+  if (!loaded) return <div className="wrap"><p role="status">{status}</p>{status.includes("No pudimos") && <button className="btn" onClick={retry}>Reintentar</button>}</div>;
 
   if (stage === "welcome") {
     return (
@@ -142,6 +137,7 @@ function TestPage() {
             <li>(Puedes volver a páginas anteriores en cualquier momento.)</li>
           </ul>
         </div>
+        <p>{user ? "Tu progreso se guarda automáticamente en tu cuenta para que puedas retomarlo." : "Puedes hacerlo sin registrarte. Si sales antes de terminar, perderás el progreso."}</p>
         <button className="btn-start" onClick={() => { setStage("test"); top(); }}>Iniciar test vocacional →</button>
         <Link className="home-back" to="/">← Volver al inicio</Link>
       </div>
@@ -164,6 +160,7 @@ function TestPage() {
         {stage === "test" && (
           <>
             <div className="q-list">
+              {user && <p role="status">{status}{status.includes("No pudimos") && <button className="btn" onClick={retry}>Reintentar guardado</button>}</p>}
               {actual.questions.map((q) => (
                 <div key={q.n} className={`q-item${pendientes.has(q.n) ? " q-item-incompleta" : ""}`}>
                   <div className="q-num" aria-hidden="true">{String(q.n).padStart(2, "0")}</div>
@@ -218,6 +215,12 @@ function TestPage() {
           </div>
         )}
       </div>
+      <Modal open={blocker.status === "blocked"} onClose={() => blocker.reset?.()} labelledBy="exitTestTitle">
+        <h3 id="exitTestTitle">{user ? "Tu progreso aún no está guardado" : "¿Salir del test?"}</h3>
+        <p>{user ? "No pudimos guardar tus últimas respuestas. Continúa y reintenta el guardado antes de salir." : "Si sales en este momento, perderás todo tu progreso y tendrás que comenzar el test nuevamente. ¿Estás seguro?"}</p>
+        {!user && <button className="btn-danger" onClick={() => { setAnswers({}); try { sessionStorage.removeItem("whatido_progress_v1"); } catch {} blocker.proceed?.(); }}>Sí, salir</button>}
+        <button className="btn-soft" onClick={() => blocker.reset?.()}>No, continuar</button>
+      </Modal>
     </div>
   );
 }
@@ -245,10 +248,11 @@ function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<
       puntajes: res.puntajes as unknown as NonNullable<Json>,
       resultado: res as unknown as NonNullable<Json>,
       answers: answers as unknown as NonNullable<Json>,
-    }).then(({ error }) => {
+    }).then(async ({ error }) => {
       guardando.delete(clave);
       if (error) { setState("error"); return; }
       sessionStorage.setItem(SAVED_KEY, clave);
+      try { await clearTestProgress(uid); } catch { /* result remains saved; draft cleanup can be retried on next completion */ }
       qc.invalidateQueries({ queryKey: ["results", uid] });
       setState("saved");
     });

@@ -1,5 +1,5 @@
 # Roadmap
-- [x] Rewrite the vocational test scoring algorithm (v2)
-- [x] Move site into this project (home, test, carreras, life-hacks) with v2 scoring
-- [x] Real Google sign-in, profile (name + photo)
-- [x] Save test results and favorite careers per user
+- [ ] Save account-specific test drafts and confirm guest exits; verify flows.
+- [ ] Audit account controls, retain distinct actions and expose failures.
+- [ ] Show verified university program links; label unverified catalog entries honestly.
+- [ ] GitHub public visibility for emmanuelgomezalvar-cloud/What-i-do-2: no GitHub connection; anonymous lookup returns 404. Tracked .env contains public configuration; user requested no .env in a public repository, including history. Provide safe manual instructions without rewriting history.

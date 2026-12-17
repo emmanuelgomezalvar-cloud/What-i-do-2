@@ -61,6 +61,31 @@ export type Database = {
         }
         Relationships: []
       }
+      test_progress: {
+        Row: {
+          answers: NonNullable<Json>
+          current_page: number
+          last_question: number | null
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          answers?: NonNullable<Json>
+          current_page?: number
+          last_question?: number | null
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          answers?: NonNullable<Json>
+          current_page?: number
+          last_question?: number | null
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       test_results: {
         Row: {
           answers: NonNullable<Json>
