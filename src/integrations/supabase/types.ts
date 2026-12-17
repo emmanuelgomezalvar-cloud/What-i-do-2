@@ -21,6 +21,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           career: string
           created_at?: string
@@ -43,6 +44,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -61,30 +63,31 @@ export type Database = {
       }
       test_results: {
         Row: {
-          answers: Json
+          answers: NonNullable<Json>
           codigo: string
           created_at: string
           id: string
-          puntajes: Json
-          resultado: Json
+          puntajes: NonNullable<Json>
+          resultado: NonNullable<Json>
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          answers: Json
+          answers: NonNullable<Json>
           codigo?: string
           created_at?: string
           id?: string
-          puntajes: Json
-          resultado: Json
+          puntajes: NonNullable<Json>
+          resultado: NonNullable<Json>
           user_id: string
         }
         Update: {
-          answers?: Json
+          answers?: NonNullable<Json>
           codigo?: string
           created_at?: string
           id?: string
-          puntajes?: Json
-          resultado?: Json
+          puntajes?: NonNullable<Json>
+          resultado?: NonNullable<Json>
           user_id?: string
         }
         Relationships: []
