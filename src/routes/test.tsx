@@ -242,9 +242,9 @@ function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<
     supabase.from("test_results").insert({
       user_id: uid,
       codigo: res.codigo,
-      puntajes: res.puntajes as unknown as Json,
-      resultado: res as unknown as Json,
-      answers: answers as unknown as Json,
+      puntajes: res.puntajes as unknown as NonNullable<Json>,
+      resultado: res as unknown as NonNullable<Json>,
+      answers: answers as unknown as NonNullable<Json>,
     }).then(({ error }) => {
       guardando.delete(clave);
       if (error) { setState("error"); return; }
