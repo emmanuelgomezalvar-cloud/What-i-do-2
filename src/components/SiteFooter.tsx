@@ -19,8 +19,8 @@ export function SiteFooter() {
         <div className="site-footer-col">
           <h4>Información</h4>
           <ul>
-            <li><strong>Fuente de los datos:</strong> oferta de programas recopilada de los sitios oficiales de cada universidad (Medellín y área metropolitana, octubre 2026). Puede cambiar: confirma siempre en la página de la institución.</li>
-            <li><strong>Privacidad:</strong> tus respuestas del test se procesan en tu navegador. Solo si inicias sesión, tu resultado y tus carreras favoritas se guardan en tu cuenta, y solo tú puedes verlos. Puedes borrarlos cuando quieras desde "Mi cuenta".</li>
+            <li><strong>Fuente de los datos:</strong> catálogo orientativo de Medellín y su área metropolitana. Los programas con fecha de verificación se contrastaron con páginas oficiales; los demás están pendientes de revisión. Confirma siempre la oferta en la institución.</li>
+            <li><strong>Privacidad:</strong> el cálculo del test se hace en tu navegador. Si inicias sesión, tus respuestas y progreso se guardan automáticamente en tu cuenta, junto con tus resultados y carreras favoritas; solo tú puedes verlos. Puedes borrar resultados y favoritas desde "Mi cuenta".</li>
           </ul>
         </div>
       </div>

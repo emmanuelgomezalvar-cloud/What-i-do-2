@@ -120,7 +120,7 @@ function Results() {
             const top = res.carreras_por_nivel?.flatMap((n) => n.carreras).slice(0, 3) ?? [];
             const fecha = new Date(r.created_at).toLocaleDateString("es-CO", { day: "numeric", month: "long", year: "numeric" });
             return (
-              <li className="history-item" key={r.id}>
+              <li className="history-item" key={r.id} data-testid={`result-${r.id}`}>
                 <div className="history-row">
                   <span className="history-code">{r.codigo || "—"}</span>
                   <div className="history-meta">

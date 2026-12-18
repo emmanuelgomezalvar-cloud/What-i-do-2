@@ -1172,12 +1172,30 @@
           "carrera": "Diseño de indumentaria",
           "programas": [
             "Diseño de Vestuario"
+          ],
+          "enlaces": [
+            {
+              "programa": "Diseño de Vestuario",
+              "url": "https://upb.edu.co/pregrados/diseno-de-vestuario-medellin",
+              "fuente": "https://upb.edu.co/pregrados/diseno-de-vestuario-medellin",
+              "verificado_el": "2026-12-18",
+              "tipo": "programa"
+            }
           ]
         },
         {
           "carrera": "Diseño de moda / Estilismo",
           "programas": [
             "Diseño de Vestuario"
+          ],
+          "enlaces": [
+            {
+              "programa": "Diseño de Vestuario",
+              "url": "https://upb.edu.co/pregrados/diseno-de-vestuario-medellin",
+              "fuente": "https://upb.edu.co/pregrados/diseno-de-vestuario-medellin",
+              "verificado_el": "2026-12-18",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -1190,6 +1208,15 @@
           "carrera": "Diseño gráfico",
           "programas": [
             "Diseño gráfico"
+          ],
+          "enlaces": [
+            {
+              "programa": "Diseño Gráfico",
+              "url": "https://upb.edu.co/pregrados/diseno-grafico-medellin",
+              "fuente": "https://upb.edu.co/pregrados/diseno-grafico-medellin",
+              "verificado_el": "2026-12-18",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -3206,6 +3233,15 @@
           "carrera": "Diseño de interiores",
           "programas": [
             "Diseño de Espacios/Escenarios"
+          ],
+          "enlaces": [
+            {
+              "programa": "Diseño de Espacios/Escenario",
+              "url": "https://ofertaacademica.colegiatura.edu.co/diseno-de-espacios-escenario/",
+              "fuente": "https://ofertaacademica.colegiatura.edu.co/diseno-de-espacios-escenario/",
+              "verificado_el": "2026-12-18",
+              "tipo": "programa"
+            }
           ]
         },
         {
@@ -3224,12 +3260,30 @@
           "carrera": "Escenografía y vestuario",
           "programas": [
             "Diseño de Espacios/Escenarios"
+          ],
+          "enlaces": [
+            {
+              "programa": "Diseño de Espacios/Escenario",
+              "url": "https://ofertaacademica.colegiatura.edu.co/diseno-de-espacios-escenario/",
+              "fuente": "https://ofertaacademica.colegiatura.edu.co/diseno-de-espacios-escenario/",
+              "verificado_el": "2026-12-18",
+              "tipo": "programa"
+            }
           ]
         },
         {
           "carrera": "Gastronomía de autor / chef",
           "programas": [
             "Gastronomía y Cocina Profesional"
+          ],
+          "enlaces": [
+            {
+              "programa": "Gastronomía y Cocina Profesional",
+              "url": "https://ofertaacademica.colegiatura.edu.co/gastronomia-y-cocina-profesional/",
+              "fuente": "https://ofertaacademica.colegiatura.edu.co/gastronomia-y-cocina-profesional/",
+              "verificado_el": "2026-12-18",
+              "tipo": "programa"
+            }
           ]
         },
         {

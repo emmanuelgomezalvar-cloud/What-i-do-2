@@ -232,13 +232,18 @@ function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<
   const { user, ready, openLogin } = useAuth();
   const qc = useQueryClient();
   const [state, setState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [attempt, setAttempt] = useState(0);
   const id = huella(answers);
 
   const uid = user?.id;
   useEffect(() => {
     if (!uid) { setState("idle"); return; }
     const clave = `${uid}:${id}`;
-    if (sessionStorage.getItem(SAVED_KEY) === clave) { setState("saved"); return; }
+    if (sessionStorage.getItem(SAVED_KEY) === clave) {
+      setState("saving");
+      clearTestProgress(uid).then(() => setState("saved"), () => setState("error"));
+      return;
+    }
     if (guardando.has(clave)) return; // ya se está guardando (evita duplicados)
     guardando.add(clave);
     setState("saving");
@@ -248,15 +253,15 @@ function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<
       puntajes: res.puntajes as unknown as NonNullable<Json>,
       resultado: res as unknown as NonNullable<Json>,
       answers: answers as unknown as NonNullable<Json>,
-    }).then(async ({ error }) => {
+    }).select("id").single().then(async ({ error }) => {
       guardando.delete(clave);
       if (error) { setState("error"); return; }
       sessionStorage.setItem(SAVED_KEY, clave);
-      try { await clearTestProgress(uid); } catch { /* result remains saved; draft cleanup can be retried on next completion */ }
+      try { await clearTestProgress(uid); } catch { setState("error"); return; }
       qc.invalidateQueries({ queryKey: ["results", uid] });
       setState("saved");
     });
-  }, [uid, id]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [uid, id, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!ready) return null;
   if (!user) {
@@ -267,8 +272,8 @@ function SaveNote({ answers, res }: { answers: Answers; res: Extract<ReturnType<
       </div>
     );
   }
-  if (state === "saving") return <div className="save-note">Guardando en tu cuenta…</div>;
-  if (state === "error") return <div className="save-note">No pudimos guardar tu resultado. Recarga la página para intentarlo de nuevo.</div>;
+  if (state === "idle" || state === "saving") return <div className="save-note">Guardando en tu cuenta…</div>;
+  if (state === "error") return <div className="save-note">No pudimos completar el guardado. <button onClick={() => setAttempt((n) => n + 1)}>Reintentar guardado</button></div>;
   return (
     <div className="save-note ok">
       <span>✓ Resultado guardado en tu cuenta.</span>
