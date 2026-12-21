@@ -3,6 +3,8 @@ import { normalizar } from "@/lib/site";
 
 export interface Universidad {
   id: string; nombre: string; sigla: string; tipo: string; web?: string; cobertura?: string; nota?: string;
+  /** URL del logo oficial. Si falta, se muestran las iniciales. */
+  logo?: string;
   carreras: { carrera: string; programas: string[]; enlaces?: EnlacePrograma[] }[];
 }
 export interface EnlacePrograma { programa: string; url: string; fuente: string; verificado_el: string; tipo: string }

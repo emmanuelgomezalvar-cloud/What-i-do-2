@@ -79,7 +79,9 @@ function Careers() {
             <details className="uni-card" key={u.id + (q ? "-q" : "")} open={!!q}>
               <summary>
                 <span className="uni-head">
-                  <span className="uni-logo uni-logo-text">{siglaCorta(u.sigla)}</span>
+                  <span className={`uni-logo${u.logo ? "" : " uni-logo-text"}`}>
+                    {u.logo ? <img src={u.logo} alt={`Logo de ${u.nombre}`} loading="lazy" /> : siglaCorta(u.sigla)}
+                  </span>
                   <span className="uni-title">{u.nombre}</span>
                 </span>
                 <span className="uni-meta">
