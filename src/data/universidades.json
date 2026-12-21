@@ -323,6 +323,7 @@
     },
     {
       "id": "unal",
+      "logo": "/__l5e/assets-v1/5495e687-7484-42d1-87af-c77783461ad1/unal.png",
       "nombre": "Universidad Nacional de Colombia, sede Medellín",
       "sigla": "UNAL",
       "tipo": "Pública",
@@ -469,6 +470,7 @@
     },
     {
       "id": "pjic",
+      "logo": "/__l5e/assets-v1/a48adfde-2c19-4b40-a266-3853b6426d90/pjic.png",
       "nombre": "Politécnico Colombiano Jaime Isaza Cadavid",
       "sigla": "Politécnico JIC",
       "tipo": "Pública",
@@ -576,6 +578,7 @@
     },
     {
       "id": "iudigital",
+      "logo": "/__l5e/assets-v1/ad2e9cb2-6767-43b7-a195-ddcd7f6f193f/iudigital.png",
       "nombre": "IU Digital de Antioquia (virtual)",
       "sigla": "IU Digital",
       "tipo": "Pública",
@@ -687,6 +690,7 @@
     },
     {
       "id": "pascual",
+      "logo": "/__l5e/assets-v1/aa6b5294-f701-4d6b-816f-63ede98297f3/pascual.png",
       "nombre": "Institución Universitaria Pascual Bravo",
       "sigla": "Pascual Bravo",
       "tipo": "Pública",
@@ -780,6 +784,7 @@
     },
     {
       "id": "itm",
+      "logo": "/__l5e/assets-v1/e6da0bf1-d362-41a3-aedc-18006b7e95d8/itm.png",
       "nombre": "Instituto Tecnológico Metropolitano",
       "sigla": "ITM",
       "tipo": "Pública",
@@ -886,6 +891,7 @@
     },
     {
       "id": "tdea",
+      "logo": "/__l5e/assets-v1/e790ed79-e033-47fd-89f6-292f31f8077d/tdea.png",
       "nombre": "Tecnológico de Antioquia",
       "sigla": "TdeA",
       "tipo": "Pública",
@@ -972,6 +978,7 @@
     },
     {
       "id": "colmayor",
+      "logo": "/__l5e/assets-v1/5d959301-2a26-4650-8116-3e43d875a450/colmayor.png",
       "nombre": "Institución Universitaria Colegio Mayor de Antioquia",
       "sigla": "Colegio Mayor",
       "tipo": "Pública",
@@ -1049,6 +1056,7 @@
     },
     {
       "id": "upb",
+      "logo": "/__l5e/assets-v1/895c2151-50c2-410e-b4ac-5888cd1c24de/upb.png",
       "nombre": "Universidad Pontificia Bolivariana, sede Medellín",
       "sigla": "UPB",
       "tipo": "Privada",
@@ -1331,6 +1339,7 @@
     },
     {
       "id": "eafit",
+      "logo": "/__l5e/assets-v1/217bc430-60d7-4f4e-b41a-0c6a0089ce2d/eafit.png",
       "nombre": "Universidad EAFIT",
       "sigla": "EAFIT",
       "tipo": "Privada",
@@ -1558,6 +1567,7 @@
     },
     {
       "id": "udem",
+      "logo": "/__l5e/assets-v1/b8c90f2f-af81-4539-9a84-d11ebe0240da/udem.png",
       "nombre": "Universidad de Medellín",
       "sigla": "UdeM",
       "tipo": "Privada",
@@ -1714,6 +1724,7 @@
     },
     {
       "id": "amigo",
+      "logo": "/__l5e/assets-v1/ee524d4d-b984-46c0-80b1-74e8cbabd52f/amigo.png",
       "nombre": "Universidad Católica Luis Amigó",
       "sigla": "Luis Amigó",
       "tipo": "Privada",
@@ -1840,6 +1851,7 @@
     },
     {
       "id": "usb",
+      "logo": "/__l5e/assets-v1/41d5cd23-23db-46e2-bd9f-cb06e298ef47/usb.png",
       "nombre": "Universidad de San Buenaventura, Medellín",
       "sigla": "USB",
       "tipo": "Privada",
@@ -1955,6 +1967,7 @@
     },
     {
       "id": "ces",
+      "logo": "/__l5e/assets-v1/e260f43c-15c8-4a2e-9cd0-79b8a32e8085/ces.png",
       "nombre": "Universidad CES",
       "sigla": "CES",
       "tipo": "Privada",
@@ -2056,6 +2069,7 @@
     },
     {
       "id": "ucc",
+      "logo": "/__l5e/assets-v1/69a7a5bd-cbc0-474e-9283-85058d5c1711/ucc.png",
       "nombre": "Universidad Cooperativa de Colombia, Medellín-Envigado",
       "sigla": "UCC",
       "tipo": "Privada",
@@ -2133,6 +2147,7 @@
     },
     {
       "id": "fumc",
+      "logo": "/__l5e/assets-v1/280912ee-2947-4675-b0da-415f03956525/fumc.png",
       "nombre": "Fundación Universitaria María Cano",
       "sigla": "María Cano",
       "tipo": "Privada",
@@ -2198,6 +2213,7 @@
     },
     {
       "id": "esumer",
+      "logo": "/__l5e/assets-v1/61511a23-d08e-4795-855b-81b21ddf0598/esumer.png",
       "nombre": "ESUMER",
       "sigla": "ESUMER",
       "tipo": "Privada",
@@ -2268,6 +2284,7 @@
     },
     {
       "id": "unaula",
+      "logo": "/__l5e/assets-v1/050b7d09-6637-4cd0-9664-95b68c06a9d3/unaula.png",
       "nombre": "Universidad Autónoma Latinoamericana",
       "sigla": "UNAULA",
       "tipo": "Privada",
@@ -2341,6 +2358,7 @@
     },
     {
       "id": "remington",
+      "logo": "/__l5e/assets-v1/4067afc0-9442-41e1-bd37-105543f94190/remington.png",
       "nombre": "Corporación Universitaria Remington",
       "sigla": "Uniremington",
       "tipo": "Privada",
@@ -2420,6 +2438,7 @@
     },
     {
       "id": "eia",
+      "logo": "/__l5e/assets-v1/2bae1d82-a7e0-4868-8f76-666863473cd7/eia.png",
       "nombre": "Universidad EIA",
       "sigla": "EIA",
       "tipo": "Privada",
@@ -2486,6 +2505,7 @@
     },
     {
       "id": "usta-medellin",
+      "logo": "/__l5e/assets-v1/17dff511-b497-4406-8760-f03f8ce606fb/usta-medellin.png",
       "nombre": "Universidad Santo Tomás - Sede Medellín",
       "sigla": "USTA",
       "tipo": "Privada",
@@ -2584,6 +2604,7 @@
     },
     {
       "id": "iush",
+      "logo": "/__l5e/assets-v1/133dd4ec-23fb-405c-bec6-826d0adc1e0b/iush.png",
       "nombre": "Institución Universitaria Salazar y Herrera",
       "sigla": "IUSH",
       "tipo": "Privada",
@@ -2749,6 +2770,7 @@
     },
     {
       "id": "escolme",
+      "logo": "/__l5e/assets-v1/0d39c68c-5f7f-45f7-acdd-a971c55ff8b8/escolme.png",
       "nombre": "Institución Universitaria ESCOLME",
       "sigla": "ESCOLME",
       "tipo": "Privada",
@@ -2854,6 +2876,7 @@
     },
     {
       "id": "bellas-artes",
+      "logo": "/__l5e/assets-v1/29b2714d-5814-4e8e-8934-31caa04f33dc/bellas-artes.png",
       "nombre": "Fundación Universitaria Bellas Artes",
       "sigla": "FUBA",
       "tipo": "Privada",
@@ -2914,6 +2937,7 @@
     },
     {
       "id": "uniminuto-antioquia",
+      "logo": "/__l5e/assets-v1/9aead2cb-9334-4221-bd49-3cb4f0939606/uniminuto-antioquia.png",
       "nombre": "Corporación Universitaria Minuto de Dios - Rectoría Antioquia",
       "sigla": "UNIMINUTO",
       "tipo": "Privada",
@@ -3000,6 +3024,7 @@
     },
     {
       "id": "americana",
+      "logo": "/__l5e/assets-v1/1a3ef270-62ef-4ed1-8760-789beb63719c/americana.png",
       "nombre": "Corporación Universitaria Americana",
       "sigla": "Americana",
       "tipo": "Privada",
@@ -3102,6 +3127,7 @@
     },
     {
       "id": "ucolombia",
+      "logo": "/__l5e/assets-v1/cfe28763-7ee3-48ec-8bc7-72fd7c74f774/ucolombia.png",
       "nombre": "Corporación Universitaria U de Colombia",
       "sigla": "U de Colombia",
       "tipo": "Privada",
@@ -3217,6 +3243,7 @@
     },
     {
       "id": "colegiatura",
+      "logo": "/__l5e/assets-v1/3a9f6bbf-8ba9-4d7b-8e9b-0c498b892ba7/colegiatura.png",
       "nombre": "Corporación Colegiatura Colombiana",
       "sigla": "Colegiatura",
       "tipo": "Privada",
@@ -3309,6 +3336,7 @@
     },
     {
       "id": "poli-medellin",
+      "logo": "/__l5e/assets-v1/6e1acafa-91f1-418e-9832-3c77b67c8e44/poli-medellin.png",
       "nombre": "Politécnico Grancolombiano - Sede Medellín",
       "sigla": "Poli",
       "tipo": "Privada",
@@ -3406,6 +3434,7 @@
     },
     {
       "id": "ceipa",
+      "logo": "/__l5e/assets-v1/7756c213-7721-410e-82a6-28be12f7159b/ceipa.png",
       "nombre": "CEIPA Business School",
       "sigla": "CEIPA",
       "tipo": "Privada",
@@ -3529,6 +3558,7 @@
     },
     {
       "id": "uam",
+      "logo": "/__l5e/assets-v1/0ab5eb08-c50d-40ad-90f8-89c199e1fd84/uam.png",
       "nombre": "Institución Universitaria Visión de las Américas",
       "sigla": "UAM",
       "tipo": "Privada",
@@ -3571,6 +3601,7 @@
     },
     {
       "id": "ucn",
+      "logo": "/__l5e/assets-v1/d2b36037-46d6-4287-b197-3d1c428fd163/ucn.png",
       "nombre": "Fundación Universitaria Católica del Norte",
       "sigla": "UCN",
       "tipo": "Privada",
@@ -3712,6 +3743,7 @@
     },
     {
       "id": "asa",
+      "logo": "/__l5e/assets-v1/d9a47b0a-cccb-4e4f-bb81-c8161b36bfe5/asa.png",
       "nombre": "Corporación Academia Superior de Artes",
       "sigla": "ASA",
       "tipo": "Privada",
@@ -3772,6 +3804,7 @@
     },
     {
       "id": "atec",
+      "logo": "/__l5e/assets-v1/4580bce1-27ac-4579-bb86-dc980f4e00d8/atec.png",
       "nombre": "Corporación Academia Tecnológica de Colombia",
       "sigla": "ATEC",
       "tipo": "Privada",
@@ -3801,6 +3834,7 @@
     },
     {
       "id": "lasallista",
+      "logo": "/__l5e/assets-v1/530a37b6-dbe2-4031-b292-1a32d70ad708/lasallista.png",
       "nombre": "Corporación Universitaria Lasallista",
       "sigla": "Unilasallista",
       "tipo": "Privada",
@@ -3880,6 +3914,7 @@
     },
     {
       "id": "unisabaneta",
+      "logo": "/__l5e/assets-v1/6cc6920b-bcfb-4205-8e60-aabfc158e81c/unisabaneta.png",
       "nombre": "Corporación Universitaria de Sabaneta J. Emilio Valderrama",
       "sigla": "Unisabaneta",
       "tipo": "Privada",
@@ -3928,6 +3963,7 @@
     },
     {
       "id": "san-martin",
+      "logo": "/__l5e/assets-v1/c6b4f103-16f7-40c4-976b-725422431805/san-martin.png",
       "nombre": "Fundación Universitaria San Martín",
       "sigla": "San Martín",
       "tipo": "Privada",
@@ -3957,6 +3993,7 @@
     },
     {
       "id": "esap",
+      "logo": "/__l5e/assets-v1/cde7ef69-74c1-4dcc-8fd3-03823a7fe959/esap.png",
       "nombre": "Escuela Superior de Administración Pública - Territorial Antioquia",
       "sigla": "ESAP",
       "tipo": "Pública",
@@ -3980,6 +4017,7 @@
     },
     {
       "id": "unad",
+      "logo": "/__l5e/assets-v1/c7debad5-1088-474b-bc01-e68381e48cc5/unad.png",
       "nombre": "Universidad Nacional Abierta y a Distancia - CEAD Medellín",
       "sigla": "UNAD",
       "tipo": "Pública",
@@ -4061,6 +4099,7 @@
     },
     {
       "id": "sena-antioquia",
+      "logo": "/__l5e/assets-v1/4f8d060d-252e-4023-890a-becb0e1589d6/sena-antioquia.png",
       "nombre": "SENA - Regional Antioquia",
       "sigla": "SENA",
       "tipo": "Pública",
@@ -4292,6 +4331,7 @@
     },
     {
       "id": "debora-arango",
+      "logo": "/__l5e/assets-v1/6977cb21-395f-4c1d-adf3-3ad96b3825ef/debora-arango.png",
       "nombre": "Escuela Superior Tecnológica de Artes Débora Arango",
       "sigla": "ETDA",
       "tipo": "Pública",
@@ -4351,6 +4391,7 @@
     },
     {
       "id": "iue",
+      "logo": "/__l5e/assets-v1/f11a0c2f-9424-4bca-acdb-555db49edbc6/iue.png",
       "nombre": "Institución Universitaria de Envigado",
       "sigla": "IUE",
       "tipo": "Pública",
@@ -4474,6 +4515,7 @@
     },
     {
       "id": "aaa",
+      "logo": "/__l5e/assets-v1/c09cbac6-357e-40a9-9413-98f5b1d36569/aaa.png",
       "nombre": "Academia Antioqueña de Aviación",
       "sigla": "AAA",
       "tipo": "Privada",
@@ -4495,6 +4537,7 @@
     },
     {
       "id": "fusbc",
+      "logo": "/__l5e/assets-v1/ba6a3841-a5c9-4a3d-99a9-d2b0b0f2bea5/fusbc.png",
       "nombre": "Fundación Universitaria Seminario Bíblico de Colombia",
       "sigla": "FUSBC",
       "tipo": "Privada",
@@ -4513,6 +4556,7 @@
     },
     {
       "id": "unac",
+      "logo": "/__l5e/assets-v1/e51ade39-d4d1-46c0-bd3c-fb44b8d88c37/unac.png",
       "nombre": "Universidad Adventista de Colombia",
       "sigla": "UNAC",
       "tipo": "Privada",
@@ -4556,6 +4600,7 @@
     },
     {
       "id": "ean",
+      "logo": "/__l5e/assets-v1/8378a5d0-039b-4cf9-959d-c4dfdf60824e/ean.png",
       "nombre": "Universidad EAN - Nodo Medellín",
       "sigla": "EAN",
       "tipo": "Privada",
@@ -4646,6 +4691,7 @@
     },
     {
       "id": "halcones",
+      "logo": "/__l5e/assets-v1/24097431-9b4b-475b-a908-6919c5dee756/halcones.png",
       "nombre": "Escuela de Aviación Los Halcones (Halcones Aviation School)",
       "sigla": "Halcones",
       "tipo": "Privada",
